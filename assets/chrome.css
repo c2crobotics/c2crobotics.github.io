@@ -111,3 +111,11 @@ body.race .mobile-menu .mm-cta .mm-btn{display:flex!important;align-items:center
 body.race .mobile-menu .mm-sub{display:flex;flex-direction:column;gap:0;margin:0 0 6px;padding:0 0 0 18px;border:0;background:none}
 body.race .mobile-menu .mm-sub a{display:block;min-height:0;padding:5px 0;border:0;border-radius:0;background:none;font-family:var(--c-serif);font-variation-settings:"SOFT" 100;font-size:1.08rem;font-weight:500;line-height:1.3;color:#4a5370}
 body.race .mobile-menu .mm-sub a.active{color:var(--c-acc);font-weight:600;border:0}
+/* language switch: always in the top bar (phones too), not inside the menu */
+@media (max-width:1240px){body.race nav.top .nav-right .lang{display:inline-flex!important}body.race .mobile-menu .lang{display:none!important}}
+@media (max-width:480px){body.race nav.top .nav-right{gap:6px}body.race nav.top .nav-right .lang button{padding:5px 8px;font-size:.72rem}}
+@media (max-width:420px){body.race nav.top .brand{font-size:.98rem;gap:7px;min-width:0;white-space:nowrap}body.race nav.top .brand img{width:32px;height:32px}body.race nav.top .nav-right{gap:2px;flex-shrink:0}body.race nav.top .nav-right .lang button{padding:5px 7px}body.race nav.top .nav-search{width:34px}}
+@media (max-width:340px){body.race nav.top .brand{font-size:0;gap:0}}
+/* class filters on phones: one row each that slides sideways, no wrapping */
+@media (max-width:760px){.seg,.race .seg,.seg.filters{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.seg button{flex:0 0 auto;white-space:nowrap;scroll-snap-align:start}}
