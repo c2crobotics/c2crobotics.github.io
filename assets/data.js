@@ -554,7 +554,7 @@ window.C2C = {
      (setup: server/formspree-setup.md). A Google Sheet web app also works
      (server/google-sheet-forms/README.md). While empty, both forms open the parent's email app with
      everything filled in, addressed to the email below, so nothing is lost. */
-  registration: { endpoint:'https://script.google.com/macros/s/AKfycbwSGuRaKxbAB5N-nE-mpyqbPTUhJQXp0UPBBN-58F5QVo-SD0MUs60Wx55vvJP8K2q9iQ/exec', email:'info@c2crobotics.com' },
+  registration: { endpoint:'https://script.google.com/macros/s/AKfycbzqDx63o3GAdONfYlHp989gd7xRlp3HFNIrcxxiqlMSfXtNl2sExhuTkVk9ADGfM6HM/exec', email:'info@c2crobotics.com' },
 
   /* EMAIL LIST — Mailchimp (free plan) or similar. In Mailchimp: Audience → Signup forms →
      Embedded form, copy the <form action="..."> address and paste it below. While empty, the
