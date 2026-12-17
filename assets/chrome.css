@@ -81,3 +81,33 @@ footer li.sub{padding-left:14px}
 @media (min-width:1081px){body.race nav.top .nav-links,body.race nav.top .nav-cta,body.race nav.top .nav-right .lang{display:flex}body.race nav.top .burger{display:none}}
 @media (max-width:1239px){body.race nav.top .nav-try{display:none}}
 @media (min-width:1240px){body.race nav.top .nav-try{display:inline-flex}}
+
+/* mobile menu: smaller, Teams folds closed, buttons side by side */
+body.race .mobile-menu{gap:0}
+body.race .mobile-menu>a,body.race .mobile-menu summary{font-size:1.35rem;line-height:1.3;padding:6px 0}
+body.race .mobile-menu summary{font-family:var(--c-serif);font-weight:600;color:var(--c-ink);cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:44px}
+body.race .mobile-menu summary::-webkit-details-marker{display:none}
+body.race .mobile-menu summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+body.race .mobile-menu details[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+body.race .mobile-menu summary.active{color:var(--c-acc)}
+body.race .mobile-menu .mm-sub{display:flex;flex-direction:column;margin:0 0 6px 2px;padding-left:16px;border-left:2px solid #dfe3ec}
+body.race .mobile-menu .mm-sub a{font-family:var(--c-ui);font-size:1rem;font-weight:500;color:var(--c-mut);line-height:1.2;min-height:40px}
+body.race .mobile-menu .mm-sub a.active{color:var(--c-acc);font-weight:600}
+body.race .mobile-menu .mm-cta{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+body.race .mobile-menu .mm-btn{display:inline-flex;justify-content:center;flex:1 1 140px;margin:0;padding:12px 18px;border-radius:999px;font-family:var(--c-ui);font-size:.95rem;font-weight:600;letter-spacing:0;background:var(--c-acc);color:#fff!important}
+body.race .mobile-menu .mm-btn.alt{background:var(--c-soft);color:var(--c-acc)!important}
+body.race .mobile-menu .mm-group summary{text-transform:none;letter-spacing:-.01em;background:none;border:0;border-radius:0;padding:6px 0;font-size:1.35rem;justify-content:flex-start}
+body.race .mobile-menu .mm-btn{align-items:center;line-height:1.2;min-height:46px}
+/* mobile menu, calmer: even rows, Teams opens into a soft card, no side line */
+body.race .mobile-menu details.mm-group{margin:0;padding:0;border:0}
+body.race .mobile-menu>a,body.race .mobile-menu summary{padding:7px 0;margin:0}
+body.race .mobile-menu summary::after{width:7px;height:7px;border-width:0 1.8px 1.8px 0;opacity:.55}
+body.race .mobile-menu .mm-sub{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:4px 0 10px;padding:0;border:0}
+body.race .mobile-menu .mm-sub a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;background:#fff;border:1px solid #e3e7f0;font-family:var(--c-ui);font-size:.95rem;font-weight:500;color:var(--c-ink)}
+body.race .mobile-menu .mm-sub a.active{border-color:var(--c-acc);color:var(--c-acc);font-weight:600}
+body.race .mobile-menu .mm-cta{align-items:stretch}body.race .mobile-menu .mm-cta .mm-btn{margin:0!important;min-height:48px;font-family:var(--c-ui);font-size:1rem;font-weight:600}
+body.race .mobile-menu .mm-cta .mm-btn{display:flex!important;align-items:center;justify-content:center;text-align:center;white-space:nowrap;height:50px;min-height:50px;padding:0 16px!important;line-height:1}
+/* Teams sub-links: same serif as the menu, smaller, indented, no boxes */
+body.race .mobile-menu .mm-sub{display:flex;flex-direction:column;gap:0;margin:0 0 6px;padding:0 0 0 18px;border:0;background:none}
+body.race .mobile-menu .mm-sub a{display:block;min-height:0;padding:5px 0;border:0;border-radius:0;background:none;font-family:var(--c-serif);font-variation-settings:"SOFT" 100;font-size:1.08rem;font-weight:500;line-height:1.3;color:#4a5370}
+body.race .mobile-menu .mm-sub a.active{color:var(--c-acc);font-weight:600;border:0}

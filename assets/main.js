@@ -88,7 +88,7 @@ const top=document.createElement('div'); top.id='chrome-top'; document.body.prep
 const foot=document.createElement('footer'); document.body.append(foot);
 /* Teams, Roster, Awards, Compete and the path to a team sit together: one "Teams" menu in the header */
 const IN_TEAMS=['roster','trophies','compete'];
-const teamLinks=()=>[...NAV.filter(n=>n[3]==='teams'||IN_TEAMS.includes(n[3])),['team-path.html','foot.path','Path to a team','team-path']];
+const teamLinks=()=>NAV.filter(n=>n[3]==='teams'||IN_TEAMS.includes(n[3]));
 /* each entry is a page; the Teams entry brings its group with it (cls marks the ones under it) */
 const grouped=fn=>NAV.filter(n=>!IN_TEAMS.includes(n[3])).map(n=>n[3]==='teams'?teamLinks().map((g,i)=>fn(g,i?'sub':'')).join(''):fn(n,'')).join('');
 function renderChrome(){
@@ -105,7 +105,7 @@ function renderChrome(){
     <button type="button" class="burger" aria-label="${t('a11y.menu','Menu')}" aria-expanded="false" aria-controls="mmenu" id="burger"><span></span><span></span><span></span></button></div>
   </div></nav>
   <div class="mobile-menu" id="mmenu" inert><a href="index.html" class="${page==='home'?'active':''}">${t('nav.home','Home')}</a>${NAV.filter(n=>!IN_TEAMS.includes(n[3])).map(n=>n[3]!=='teams'?mlink(n):
-    `<details class="mm-group"${inGroup?' open':''}><summary class="${inGroup?'active':''}">${t(n[1],n[2])}</summary><div class="mm-sub">${teamLinks().map(mlink).join('')}</div></details>`).join('')}<div class="mm-cta"><a href="register.html" class="mm-btn">${t('nav.register','Register')} →</a><a href="start.html#tour" class="mm-btn alt">${t('w.try','Schedule a tour')}</a></div>${langToggle()}</div>`;
+    `<details class="mm-group"${inGroup?' open':''}><summary class="${inGroup?'active':''}">${t(n[1],n[2])}</summary><div class="mm-sub">${teamLinks().map(l=>l[3]==='teams'?[l[0],'nav.allteams','All teams',l[3]]:l).map(mlink).join('')}</div></details>`).join('')}<div class="mm-cta"><a href="register.html" class="mm-btn">${t('nav.register','Register')} →</a><a href="start.html#tour" class="mm-btn alt">${t('w.try','Schedule a tour')}</a></div>${langToggle()}</div>`;
   const S=D.socials,C=D.contact;
   foot.innerHTML=`<div class="wrap">
   <div class="foot">
