@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://*.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://*.list-manage.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compete · Coast 2 Coast Robotics</title>
+<meta name="description" content="Live VEX skills rankings for Coast 2 Coast Robotics teams (world and region), plus upcoming competitions.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coast 2 Coast Robotics">
+<meta property="og:title" content="Compete · Coast 2 Coast Robotics">
+<meta property="og:description" content="Live VEX skills rankings for Coast 2 Coast Robotics teams (world and region), plus upcoming competitions.">
+<meta property="og:url" content="https://www.c2crobotics.com/compete.html">
+<meta property="og:image" content="https://www.c2crobotics.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.c2crobotics.com/compete.html">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Inter:wght@400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="compete" class="race">
+<main id="content">
+
+<header class="phead on-dark">
+  <div class="bgimg"><img style="object-position:40% 60%" src="assets/img/gallery/md/wpi-2022-093.webp" srcset="assets/img/gallery/sm/wpi-2022-093.webp 640w, assets/img/gallery/md/wpi-2022-093.webp 1100w" sizes="(max-width:900px) calc(100vw - 32px), 440px" alt=""></div>
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="crumb mono fade-up"><a href="index.html" data-i18n="nav.home">Home</a><span>/</span><span data-i18n="nav.compete">Compete</span></div>
+    <h1 class="d calm-h"><span data-i18n="h.compete">Competitions</span></h1>
+    <p class="lead fade-up d1" data-i18n="cp.lead">Live skills rankings for every C2C team and the full competition calendar, straight from RobotEvents.</p>
+    <div class="scoreboard fade-up d2" style="grid-template-columns:1fr 1fr 1.6fr">
+      <div class="sb"><b id="sTeams">14</b><span data-i18n="sb.teams">Competition teams</span></div>
+      <div class="sb gold"><b id="sWorld">6</b><span data-i18n="sb.world">World Champ. awards</span></div>
+      <div class="sb next mono" id="nextComp"></div>
+    </div>
+  </div>
+</header>
+
+<section class="sec" style="padding-bottom:0"><div class="wrap"><a class="more-link" href="team-path.html"><span data-i18n="cp.path">How students join a team: Path to a team</span> →</a></div></section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="board reveal">
+      <div class="board-top">
+<h2 class="sr-only" data-i18n="cp.skillsT">Skills rankings</h2>
+        <h3 data-i18n="lb.title">Skills leaderboard</h3>
+        <div class="board-ctrl">
+          <div class="seg dark" id="skProg" role="group" aria-label="Program"><button class="on" data-v="all" data-i18n="w.allProg">All programs</button><button data-v="VEX V5">V5</button><button data-v="VEX IQ">IQ</button><button data-v="VEX U">VEX U</button></div>
+          <div class="seg dark" id="skScope" role="group" aria-label="Rank"><button class="on" data-v="world" data-i18n="sk.world">World</button><button data-v="region" data-i18n="sk.region">Region</button></div>
+        </div>
+      </div>
+      <div class="lb" id="board"></div>
+      <p style="margin:18px 0 0"><a class="more-link" href="vex.html"><span data-i18n="x.vex">New to VEX? See how the games work</span> →</a></p>
+      <p class="note" data-i18n="sk.note">C2C teams only. World rank is out of every team in the same program and grade level; region rank is within the team's RobotEvents region (New York-South). Scores are the best combined Auto + Driver skills run this season.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="head-row reveal"><div><div class="eyebrow mono" data-i18n="up.eyebrow">Up next</div><h2 class="h d" data-i18n="cp.calT">Competition calendar</h2></div><div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap"><a class="more-link" href="calendar.html"><span data-i18n="x.month">Month view</span> →</a><span class="updated" id="updated"></span></div></div>
+    <div class="upc" id="upcoming"></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div><div class="eyebrow mono" data-i18n="ach.eyebrow">Recent achievements</div><h2 class="h d" data-i18n="ach.title">Fresh hardware.</h2></div>
+      <div class="rail-nav"><button data-dir="-1" aria-label="Previous">←</button><button data-dir="1" aria-label="Next">→</button></div>
+    </div>
+    <div class="rail" id="achRail"></div>
+  </div>
+</section>
+
+</main>
+
+<script src="assets/data.js"></script>
+<script src="assets/robotevents.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/replayindex.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

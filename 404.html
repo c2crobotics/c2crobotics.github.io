@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://*.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://*.list-manage.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Coast 2 Coast Robotics</title>
+<meta name="description" content="This page could not be found.">
+<meta name="robots" content="noindex">
+<script>
+/* Old c2crobotics.com addresses: GitHub Pages shows this page for anything it can't find, so send
+   old paths to the matching new page before anything is drawn. (Exact old pages such as
+   /teams/history are redirect pages written by scripts/build_public.py, LEGACY.) */
+(()=>{const p=location.pathname.toLowerCase().replace(/\/+$/,'');
+  const M=[[/^\/courses(\/|$)/,'programs.html'],[/^\/(about-us|about)(\/|$)/,'about.html'],[/^\/blog(\/|$)/,'news.html'],
+    [/^\/post(\/|$)/,'news.html'],[/^\/teams\/history(\/|$)/,'history.html'],[/^\/teams\/roster(\/|$)/,'teams.html'],
+    [/^\/(terms-of-service|privacy-policy)(\/|$)/,'privacy.html'],[/^\/(gallery|register|contact|programs|teams)$/,null]];
+  for(const [re,to] of M){if(re.test(p)){const t='/'+(to||p.slice(1)+'.html');if(t!==location.pathname)location.replace(t);break}}})();
+</script>
+<!-- absolute paths: a host shows this page for any missing address, even in sub-folders -->
+<link rel="icon" href="/assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Inter:wght@400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<base href="/">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.nf{min-height:100svh;display:grid;align-content:center;padding:140px 0 80px}
+.nf .code{font-family:var(--serif);font-weight:600;font-size:clamp(6rem,22vw,14rem);line-height:.85;color:#cfe1ff}
+.nf .code span{color:var(--acc)}
+.nf .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+</style>
+</head>
+<body data-page="404" class="race">
+<header class="phead on-dark nf">
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="code" aria-hidden="true">4<span>0</span>4</div>
+    <h1 class="d" style="margin-top:18px" data-i18n="nf.t">Off the field.</h1>
+    <p class="lead" data-i18n="nf.p">This page doesn't exist, or it moved when the new C2C website launched. Search for what you need, or head back home.</p>
+    <div class="acts">
+      <button type="button" class="btn btn-primary" data-search><span data-i18n="nf.search">Search the site</span> <span class="arr">→</span></button>
+      <a href="index.html" class="btn btn-ghost"><span data-i18n="nf.home">Back to home</span> <span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+<main></main>
+<script src="assets/data.js"></script>
+<script src="assets/robotevents.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/replayindex.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

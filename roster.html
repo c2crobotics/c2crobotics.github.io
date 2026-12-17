@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://*.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://*.list-manage.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roster · Coast 2 Coast Robotics</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Coast 2 Coast Robotics team rosters by season.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coast 2 Coast Robotics">
+<meta property="og:title" content="Roster · Coast 2 Coast Robotics">
+<meta property="og:description" content="Coast 2 Coast Robotics team rosters by season.">
+<meta property="og:url" content="https://www.c2crobotics.com/roster.html">
+<meta property="og:image" content="https://www.c2crobotics.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.c2crobotics.com/roster.html">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Inter:wght@400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="roster" class="race">
+<main id="content">
+
+<header class="phead on-dark">
+  <div class="bgimg"><img src="assets/img/gallery/md/worlds-hs-087.webp" srcset="assets/img/gallery/sm/worlds-hs-087.webp 640w, assets/img/gallery/md/worlds-hs-087.webp 1100w" sizes="(max-width:900px) calc(100vw - 32px), 440px" alt=""></div>
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="crumb mono fade-up"><a href="index.html" data-i18n="nav.home">Home</a><span>/</span><span data-i18n="nav.roster">Roster</span></div>
+    <h1 class="d calm-h"><span data-i18n="h.roster">Team roster</span></h1>
+    <p class="lead fade-up d1" data-i18n="ros.lead">Who has competed for each C2C team, season by season. Choose a name to see that member's seasons and team awards.</p>
+  </div>
+</header>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="rp-bar">
+      <div class="rp-f rp-dd"><span class="rp-l" id="rpSeasonL" data-i18n="ros.season">Season</span><button type="button" id="rpSeasonBtn" aria-haspopup="true" aria-expanded="false" aria-controls="rpSeasons" aria-describedby="rpSeasonL"><span id="rpSeasonNow"></span><svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button><div class="rp-menu" id="rpSeasons" role="group" aria-labelledby="rpSeasonL" hidden></div></div>
+      <div class="rp-f"><span class="rp-l" id="rpProgL" data-i18n="ros.program">Program</span><div class="rp-chips" id="rpProgs" role="group" aria-labelledby="rpProgL"></div></div>
+      <label class="rp-f rp-q"><span class="rp-l" data-i18n="ros.find">Find a member</span><input type="search" id="rpSearch" placeholder="Search by name, all seasons" data-i18n-ph="ros.ph" autocomplete="off"></label>
+    </div>
+    <p class="rp-note" id="rpNote" role="status"></p>
+    <div id="rosterList"></div>
+    <p style="margin-top:40px"><a class="more-link" href="teams.html"><span data-i18n="ros.teams">About the teams</span> →</a></p>
+  </div>
+</section>
+</main>
+
+<script src="assets/data.js"></script>
+<script src="assets/robotevents.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/replayindex.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/roster.js"></script>
+</body>
+</html>

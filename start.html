@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://*.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://*.list-manage.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Start here · Coast 2 Coast Robotics</title>
+<meta name="description" content="Find the right Coast 2 Coast Robotics program in three taps, or schedule a tour of one of our labs.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coast 2 Coast Robotics">
+<meta property="og:title" content="Start here · Coast 2 Coast Robotics">
+<meta property="og:description" content="Find the right Coast 2 Coast Robotics program in three taps, or schedule a tour of one of our labs.">
+<meta property="og:url" content="https://www.c2crobotics.com/start.html">
+<meta property="og:image" content="https://www.c2crobotics.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.c2crobotics.com/start.html">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Inter:wght@400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="start" class="race">
+
+<header class="phead on-dark">
+  <div class="bgimg"><img style="object-position:40% 55%" src="assets/img/gallery/md/worlds-iq-157.webp" srcset="assets/img/gallery/sm/worlds-iq-157.webp 640w, assets/img/gallery/md/worlds-iq-157.webp 1100w" sizes="(max-width:900px) calc(100vw - 32px), 440px" alt=""></div>
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="crumb mono fade-up"><a href="index.html" data-i18n="nav.home">Home</a><span>/</span><span data-i18n="st.crumb">Start here</span></div>
+    <h1 class="d"><span class="split-line"><span data-i18n="st.l1">Find your</span></span><span class="split-line"><span class="volt-text" data-i18n="st.l2">starting line.</span></span></h1>
+    <p class="lead fade-up d1" data-i18n="st.lead">Three quick choices and we will point you to the right class, camp or bootcamp. Or schedule a tour of one of our labs.</p>
+  </div>
+</header>
+<main>
+<section class="sec"><div class="wrap">
+  <div class="head-row reveal"><div><div class="eyebrow mono" data-i18n="st.e1">Program finder</div><h2 class="h d" data-i18n="st.t1">What fits?</h2></div></div>
+  <div class="finder">
+    <div class="q"><span data-i18n="st.qGrade">Student's grade</span><div class="seg dark" data-k="grade" role="group"><button data-v="k5" data-i18n="st.g1">K–5</button><button data-v="ms" data-i18n="st.g2">6–8</button><button data-v="hs" data-i18n="st.g3">9–12</button></div></div>
+    <div class="q"><span data-i18n="st.qGoal">Goal</span><div class="seg dark" data-k="goal" role="group"><button data-v="try" data-i18n="st.o1">Try robotics</button><button data-v="team" data-i18n="st.o2">Join a competition team</button><button data-v="camp" data-i18n="st.o3">Summer camps</button></div></div>
+    <div class="q"><span data-i18n="st.qLoc">Location</span><div class="seg dark" data-k="loc" role="group"><button class="on" data-v="" data-i18n="st.any">Either</button><button data-v="Bayside">Bayside</button><button data-v="Mineola">Mineola</button></div></div>
+  </div>
+  <div id="finderOut"></div>
+</div></section>
+<section class="sec" style="padding-top:0" id="tour"><span id="trial" aria-hidden="true"></span><div class="wrap">
+  <div class="head-row reveal"><div><div class="eyebrow mono" data-i18n="st.e2">Before you commit</div><h2 class="h d" data-i18n="st.t2">Schedule a tour</h2><p class="lead" data-i18n="st.p2">Tell us who is coming and what you would like to see. We reply by email with available times.</p></div></div>
+  <form id="trialForm" class="form-grid" novalidate>
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="type" value="Tour">
+    <div class="field"><label for="tLoc" data-i18n="st.qLoc">Location</label><select id="tLoc" name="location"><option>Bayside</option><option>Mineola</option></select></div>
+    <div class="field"><label for="tName"><span data-i18n="st.fName">Parent / guardian name</span> <i>*</i></label><input id="tName" name="name" autocomplete="name" required><span class="msg" data-i18n="rg.eReq">Required</span></div>
+    <div class="field"><label for="tEmail"><span data-i18n="st.fEmail">Email</span> <i>*</i></label><input id="tEmail" name="email" type="email" autocomplete="email" required><span class="msg" data-i18n="st.eEmail">Enter a valid email</span></div>
+    <div class="field"><label for="tPhone" data-i18n="st.fPhone">Phone</label><input id="tPhone" name="phone" type="tel" autocomplete="tel"></div>
+    <div class="field"><label for="tGrade" data-i18n="st.qGrade">Student's grade</label><input id="tGrade" name="grade"></div>
+    <div class="field full"><label for="tMsg" data-i18n="st.fMsg">Anything we should know?</label><textarea id="tMsg" name="message"></textarea></div>
+    <div class="full"><button type="submit" class="btn btn-primary"><span data-i18n="st.send">Send request</span> <span class="arr">→</span></button>
+    <p class="note-box" id="mailNote" data-i18n="st.mailNote">Sending opens your email app with the request filled in, addressed to info@c2crobotics.com.</p></div>
+  </form>
+  <div id="trialDone" class="done-box" hidden><b data-i18n="st.doneT">Almost done.</b><br><span data-i18n="st.doneP">Your email app should have opened with the request. Press send there and we will get back to you. If nothing opened, email info@c2crobotics.com or call either location.</span></div>
+</div></section>
+</main>
+<script src="assets/data.js"></script>
+<script src="assets/robotevents.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/replayindex.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/pages.js"></script>
+</body>
+</html>
