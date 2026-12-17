@@ -30,9 +30,9 @@
   top:50%;left:50%;transform:translate(-50%,-50%) scale(.6);opacity:0;animation:ciGlow 1.4s ease-out .1s forwards}
 #c2cIntro .ci-in{position:relative;display:grid;justify-items:center;gap:6px;width:min(600px,90vw);transition:transform .75s cubic-bezier(.7,0,.2,1),opacity .5s}
 #c2cIntro.out .ci-in{transform:translateY(40px);opacity:0}
-#c2cIntro .ci-logo{width:84px;height:84px;border-radius:50%;background:#fff;box-shadow:0 18px 40px -18px rgba(31,63,214,.55);display:grid;place-items:center;
+#c2cIntro .ci-logo{width:min(520px,82vw,54vh);height:min(520px,82vw,54vh);border-radius:50%;background:#fff;box-shadow:0 18px 40px -18px rgba(31,63,214,.55);display:grid;place-items:center;
   transform:scale(.4) rotate(-20deg);opacity:0;animation:ciPop .7s cubic-bezier(.3,1.6,.5,1) .75s forwards}
-#c2cIntro .ci-logo img{width:70px;height:70px;border-radius:50%}
+#c2cIntro .ci-logo img{width:88%;height:88%;border-radius:50%}
 #c2cIntro svg{width:100%;height:auto;margin-top:-6px;overflow:visible}
 #c2cIntro .ci-base{fill:none;stroke:#d6e3ff;stroke-width:4;stroke-linecap:round;stroke-dasharray:2 12}
 #c2cIntro .ci-line{fill:none;stroke:#1f3fd6;stroke-width:5;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
