@@ -104,7 +104,7 @@ R.start=()=>{
       :`<p class="lead">${Z('No program matches that combination right now. Send us a message and we will help.','目前没有完全匹配的课程。请联系我们，我们会帮您安排。')}</p>`};
   $$('.finder .seg').forEach(s=>{if(s.dataset.ready)return;s.dataset.ready=1;window.C2C_UI.seg(s,v=>{st[s.dataset.k]=v;pick()})});
   $$('.finder .seg').forEach(s=>{const on=s.querySelector('button.on');if(on)st[s.dataset.k]=on.dataset.v});
-  const qg=new URLSearchParams(location.search).get('grade');if(qg&&!st.grade){const b=document.querySelector(`.finder .seg[data-k=grade] button[data-v="${qg}"]`);if(b){b.click();st.grade=qg}}
+  const qg=new URLSearchParams(location.search).get('grade');if(qg&&!st.grade){const b=[...document.querySelectorAll('.finder .seg[data-k=grade] button')].find(x=>x.dataset.v===qg);if(b){b.click();st.grade=qg}}
   pick();
   const mn=$('#mailNote');if(mn)mn.hidden=!!((D.registration||{}).endpoint);
   const f=$('#trialForm');if(f.dataset.ready)return;f.dataset.ready=1;f.addEventListener('submit',e=>{e.preventDefault();let ok=true;

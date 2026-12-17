@@ -1,0 +1,38 @@
+# Security headers — read automatically by Netlify and Cloudflare Pages.
+# (On Vercel the same rules go in vercel.json; on other hosts, in the server config.)
+
+# Content-Security-Policy: which outside sites a page may load from. One policy covers the
+# public site and the portal (hosts merge rules, so two policies would block each other).
+# If you add a new outside service (another form service, a map embed, an analytics tool),
+# add its address to the matching line or the browser will block it:
+#   connect-src = form endpoints / APIs, frame-src = embeds, script-src = scripts.
+# Name exact hosts, not wildcards: a wildcard like *.workers.dev lets any stranger's worker receive data.
+# When the RobotEvents proxy (data.js apiProxy) goes live, add its exact address, e.g. https://c2c-re.<you>.workers.dev
+# 'unsafe-inline' is needed because the pages use inline <script> blocks.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://*.supabase.co wss://*.supabase.co https://formspree.io https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://cdnjs.cloudflare.com https://cdn.jsdelivr.net; frame-src 'self' blob: https://www.youtube-nocookie.com https://www.youtube.com https://docs.google.com https://drive.google.com https://heyzine.com; worker-src 'self' blob: https://cdnjs.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://formspree.io https://*.list-manage.com; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+/portal/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+# Server-only files must never be served publicly.
+# They are not secret (no keys inside), but they don't belong on the web.
+# Best: leave them out of the deploy entirely (see portal/README.md).
+/portal/supabase/*
+  X-Robots-Tag: noindex
+/portal/tools/*
+  X-Robots-Tag: noindex
+/server/*
+  X-Robots-Tag: noindex
+/_archive/*
+  X-Robots-Tag: noindex
+/curriculum/lessons-staff.html
+  X-Robots-Tag: noindex

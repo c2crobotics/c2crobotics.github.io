@@ -1,0 +1,17 @@
+# Old c2crobotics.com addresses -> pages on the new site (read by Netlify and Cloudflare Pages).
+# Keeps old links, bookmarks and search results working after the switch.
+/courses            /programs.html   301
+/courses/*          /programs.html   301
+/teams              /teams.html      301
+/teams/history      /history.html    301
+/teams/roster       /roster.html     301
+/gallery            /gallery.html    301
+/register           /register.html   301
+/contact            /contact.html    301
+/terms-of-service   /privacy.html    301
+/privacy-policy     /privacy.html    301
+# The Membership page and the old C2C Path page now go to Path to a team (the ! makes it apply although membership.html still exists)
+/membership.html    /team-path.html  301!
+/membership         /team-path.html  301!
+/path.html          /team-path.html  301!
+/path               /team-path.html  301!
