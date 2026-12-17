@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://*.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://*.list-manage.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teams · Coast 2 Coast Robotics</title>
+<meta name="description" content="Meet the 14 Coast 2 Coast Robotics VEX V5, VEX IQ and VEX U competition teams from Bayside and Mineola, NY, with awards and live season data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coast 2 Coast Robotics">
+<meta property="og:title" content="Teams · Coast 2 Coast Robotics">
+<meta property="og:description" content="Meet the 14 Coast 2 Coast Robotics VEX V5, VEX IQ and VEX U competition teams from Bayside and Mineola, NY, with awards and live season data.">
+<meta property="og:url" content="https://c2crobotics.com/teams.html">
+<meta property="og:image" content="https://c2crobotics.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://c2crobotics.com/teams.html">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Inter:wght@400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="teams" class="race">
+<main id="content">
+
+<header class="phead on-dark">
+  <div class="bgimg"><img src="assets/img/gallery/md/worlds-hs-087.webp" srcset="assets/img/gallery/sm/worlds-hs-087.webp 640w, assets/img/gallery/md/worlds-hs-087.webp 1100w" sizes="(max-width:900px) calc(100vw - 32px), 440px" alt=""></div>
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="crumb mono fade-up"><a href="index.html" data-i18n="nav.home">Home</a><span>/</span><span data-i18n="nav.teams">Teams</span></div>
+    <h1 class="d calm-h"><span data-i18n="h.teams">Our teams</span></h1>
+    <p class="lead fade-up d1" data-i18n="tp2.lead">14 teams across VEX V5, VEX IQ and VEX U, competing out of Bayside and Mineola. Tap any team for its awards and schedule.</p>
+    <div class="scoreboard fade-up d2" style="grid-template-columns:repeat(4,1fr)">
+      <div class="sb"><b id="sTeams">14</b><span data-i18n="sb.teams">Competition teams</span></div>
+      <div class="sb"><b id="sAwards">172</b><span data-i18n="sb.awards">Awards won</span></div>
+      <div class="sb gold"><b id="sWorld">6</b><span data-i18n="sb.world">World Champ. awards</span></div>
+      <div class="sb"><b id="sState">0</b><span data-i18n="sb.state">State Champ. awards</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="teams-bar reveal">
+      <div style="display:flex;gap:8px;flex-wrap:wrap" aria-label="Jump to program">
+        <a class="btn btn-ghost btn-sm" href="#v5">VEX V5 <span class="arr">↓</span></a>
+        <a class="btn btn-ghost btn-sm" href="#iq">VEX IQ <span class="arr">↓</span></a>
+        <a class="btn btn-ghost btn-sm" href="#vexu">VEX U <span class="arr">↓</span></a>
+      </div>
+      <div class="seg" id="locSeg" role="group" aria-label="Location">
+        <button class="on" data-v="all" data-i18n="loc.all">All locations</button><button data-v="Bayside" data-i18n="loc.bayside">Bayside</button><button data-v="Mineola" data-i18n="loc.mineola">Mineola</button>
+      </div>
+    </div>
+    <p class="rp-cta"><a class="more-link" href="roster.html"><span data-i18n="ros.full">See the full roster</span> →</a></p>
+    <h2 class="sr-only" data-i18n="tm.allT">All teams</h2>
+    <div id="teamsWrap"></div>
+    <p class="aw-help"><a href="guides/vex-awards.html" data-i18n="tr.help">What do these awards mean?</a> →</p>
+    <p class="updated" id="updated" style="margin-top:40px"></p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0;padding-bottom:0">
+  <div class="wrap">
+    <div class="cta on-dark reveal">
+      <div class="cta-bg"><img style="object-position:50% 70%" src="assets/img/gallery/md/wpi-2022-137.webp" srcset="assets/img/gallery/sm/wpi-2022-137.webp 640w, assets/img/gallery/md/wpi-2022-137.webp 1100w" sizes="100vw" alt="" loading="lazy"></div>
+      <div class="mono gold" data-i18n="tcta.k">Tryouts through bootcamp</div>
+      <h2 class="d" style="margin-top:14px" data-i18n="tcta.t">Want to join a team?</h2>
+      <p data-i18n="tcta.p">Teams are by invitation after the 8-week summer Competition Bootcamp and an evaluation. Bootcamps run for VEX V5 (grades 6–12) and VEX IQ (grades K–8).</p>
+      <div class="hero-ctas"><a href="register.html" class="btn btn-light"><span data-i18n="nav.register">Register</span> <span class="arr">→</span></a><a href="programs.html" class="btn btn-ghost"><span data-i18n="tcta.b">See bootcamps</span> <span class="arr">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<dialog class="tm" id="teamDialog"></dialog>
+</main>
+
+<script src="assets/data.js"></script>
+<script src="assets/robotevents.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/replayindex.js"></script>
+<script src="assets/main.js"></script>
+<script src="assets/roster.js"></script>
+</body>
+</html>

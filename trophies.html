@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://*.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://*.list-manage.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awards · Coast 2 Coast Robotics</title>
+<meta name="description" content="Every award Coast 2 Coast Robotics teams have won since 2019: VEX World Championship and State Championship awards, Signature Event and regional awards.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coast 2 Coast Robotics">
+<meta property="og:title" content="Awards · Coast 2 Coast Robotics">
+<meta property="og:description" content="Every award Coast 2 Coast Robotics teams have won since 2019: VEX World Championship and State Championship awards, Signature Event and regional awards.">
+<meta property="og:url" content="https://c2crobotics.com/trophies.html">
+<meta property="og:image" content="https://c2crobotics.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://c2crobotics.com/trophies.html">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Inter:wght@400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="trophies" class="race">
+<main id="content">
+
+<header class="phead on-dark">
+  <div class="bgimg"><img style="object-position:50% 60%" src="assets/img/gallery/md/cradle-2022-002.webp" srcset="assets/img/gallery/sm/cradle-2022-002.webp 640w, assets/img/gallery/md/cradle-2022-002.webp 1100w" sizes="(max-width:900px) calc(100vw - 32px), 440px" alt=""></div>
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="crumb mono fade-up"><a href="index.html" data-i18n="nav.home">Home</a><span>/</span><span data-i18n="nav.trophies">Awards</span></div>
+    <h1 class="d calm-h"><span data-i18n="h.awards">Awards</span></h1>
+    <p class="lead fade-up d1" data-i18n="tr.lead">Every award won by every C2C team since 2019, all programs combined. World Championship and State Championship awards up front.</p>
+  </div>
+</header>
+
+<section class="sec">
+  <div class="wrap">
+    <figure class="tr-photo reveal">
+      <img src="assets/img/awards/trophies-unisphere-1600.webp" srcset="assets/img/awards/trophies-unisphere-800.webp 800w, assets/img/awards/trophies-unisphere-1600.webp 1600w" sizes="(max-width:1240px) calc(100vw - 40px), 1200px" width="1600" height="1143" decoding="async" alt="C2C Robotics' trophies and award plaques lined up on the steps in front of the Unisphere in Flushing Meadows Corona Park, Queens, including Southern New York State Championship, Sugar Rush 2026, Highlander Summit 2025 and Mall of America awards." data-i18n-alt="tr.photoAlt">
+      <figcaption class="mono" data-i18n="tr.photoCap">Every trophy, at the Unisphere in Queens</figcaption>
+    </figure>
+    <div class="tp-top reveal">
+      <div><div class="eyebrow mono" data-i18n="tr.total">Total trophies</div><div class="big-total" id="tpTotal">0</div></div>
+      <div>
+        <div class="seg" id="tpProg" role="group" aria-label="Program" style="margin-bottom:14px"><button class="on" data-v="all" data-i18n="w.allProg">All programs</button><button data-v="VEX V5">VEX V5</button><button data-v="VEX IQ">VEX IQ</button><button data-v="VEX U">VEX U</button></div>
+        <div class="tier-pick" id="tierPick">
+          <button class="World" data-v="World"><b>0</b><span data-i18n="tier.worldL">World Championship</span></button>
+          <button class="State" data-v="State"><b>0</b><span data-i18n="tier.stateL">State Championship</span></button>
+          <button class="Signature" data-v="Signature"><b>0</b><span data-i18n="tier.sigL">Signature Events</span></button>
+          <button class="Local" data-v="Local"><b>0</b><span data-i18n="tier.localL">Regional & Local</span></button>
+        </div>
+      </div>
+    </div>
+
+<h2 class="sr-only" data-i18n="tr.hlT">Award highlights</h2>
+    <div class="hl-head reveal"><h3 data-i18n="tier.worldL">World Championship</h3><span data-i18n="tr.worldSub">The highest stage in VEX robotics</span></div>
+    <div class="wall stagger" id="worldWall"></div>
+
+    <div class="hl-head reveal"><h3 data-i18n="tr.bannersT">State Championship</h3><span data-i18n="tr.bannersSub">New York State Championship awards</span></div>
+    <div class="wall stagger" id="stateBanners"></div>
+
+    <div class="hl-head reveal" id="awTools"><h3 data-i18n="tr.allT">Every award</h3><span class="updated" id="updated"></span></div>
+    <div class="aw-tools"><input class="search" id="awSearch" type="search" placeholder="Search team, award or event" data-i18n-ph="tr.search" aria-label="Search awards"></div>
+    <div id="awList"></div>
+    <p class="aw-help"><a href="guides/vex-awards.html" data-i18n="tr.help">What do these awards mean?</a> →</p>
+    <div class="more-btn" id="awMore"><button class="btn btn-ghost" type="button">Show all</button></div>
+    <p style="margin-top:28px"><a class="more-link" href="history.html"><span data-i18n="x.seasons">Season by season</span> →</a></p>
+    <p class="tr-note" data-i18n="tr.note">Awards come from RobotEvents. The 2022 World Championship Design Award is missing from its data feed, so it is added by hand with a link to the official event page.</p>
+  </div>
+</section>
+
+</main>
+
+<script src="assets/data.js"></script>
+<script src="assets/robotevents.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/replayindex.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>

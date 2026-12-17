@@ -1,0 +1,101 @@
+/* =====================================================================
+   C2C Tools theme — Resources, Scout and Replay pages (body.race.tools).
+   Loaded after style.css + race.css. A softer, lighter look for the
+   working tools: warm paper background, serif display type, rounded
+   pill labels and fine ruled grid lines. Shared nav + footer stay as is.
+   ===================================================================== */
+body.race.tools{
+  --paper:#f4f7fd;--card:#fff;--ink:#1d2736;--muted:#5d6878;--line:#e2e7f1;--line2:#d4dbe8;
+  --acc:#1f3fd6;--blue:#1f3fd6;--sky:#cfe1ff;--sky2:#e8f1ff;--tint:#eef3fd;--navy:#1d2736;
+  --serif:"Fraunces","Songti SC","STSong",Georgia,serif;
+  --ui:"Inter","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);color:var(--ink);font-family:var(--ui);
+}
+.tools ::selection{background:#bcd4ff;color:#0a0e18;-webkit-text-fill-color:#0a0e18;text-shadow:none}
+.tools ::-moz-selection{background:#bcd4ff;color:#0a0e18;-webkit-text-fill-color:#0a0e18;text-shadow:none}
+
+/* ruled frame: thin vertical rails either side of the content column */
+.tools .t-frame{position:relative;width:min(1280px,100% - 56px);margin:0 auto;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+@media (max-width:600px){.tools .t-frame{width:calc(100% - 32px)}}
+.tools .t-pad{padding:clamp(28px,4vw,56px) clamp(18px,3.4vw,48px)}
+.tools .t-rule{border-top:1px solid var(--line)}
+
+/* hero */
+.tools .t-hero{padding-top:clamp(120px,14vw,170px)}
+.tools .t-hero .crumb{color:var(--muted)}
+.tools .t-hero .crumb a{color:var(--muted)}
+.tools .t-title{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,8vw,6.4rem);line-height:.98;letter-spacing:-.01em;color:var(--ink);margin-top:18px;text-transform:none}
+.tools .t-title .pill{display:inline-block;background:var(--sky);border-radius:999px;padding:0 .32em .06em;margin:0 -.04em;color:var(--ink)}
+.tools .t-lead{font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.65;color:var(--muted);max-width:60ch;margin-top:22px}
+html[lang="zh"] .tools .t-title{letter-spacing:.02em;line-height:1.15}
+
+/* labels */
+.tools .t-kick{display:inline-flex;align-items:center;gap:10px;font:600 .72rem/1 var(--ui);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.tools .t-kick b{display:inline-grid;place-items:center;min-width:26px;height:22px;padding:0 6px;border-radius:6px;background:var(--ink);color:#fff;font-weight:600;font-size:.66rem}
+.tools .t-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:var(--sky2);color:#21407e;font:600 .72rem/1.4 var(--ui)}
+.tools .t-chip.live{background:#ffe3e3;color:#a41d1d}
+.tools .t-chip.live::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:tpulse 1.4s infinite}
+@keyframes tpulse{50%{opacity:.25}}
+.tools .t-h2{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.04;margin:14px 0 0;color:var(--ink);text-transform:none;letter-spacing:0}
+.tools .t-p{color:var(--muted);line-height:1.7;max-width:62ch;margin-top:14px}
+
+/* cards */
+.tools .t-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.tools .t-card{position:relative;display:flex;flex-direction:column;gap:12px;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:16px;transition:border-color .3s,transform .5s cubic-bezier(.16,1,.3,1),box-shadow .4s;color:var(--ink);text-decoration:none}
+a.t-card:hover{border-color:var(--acc);transform:translateY(-3px);box-shadow:0 18px 30px -22px rgba(29,39,54,.45)}
+.tools .t-card h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;line-height:1.08;text-transform:none;letter-spacing:0}
+.tools .t-card p{color:var(--muted);font-size:.93rem;line-height:1.6}
+.tools .t-card .go{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font:600 .8rem/1 var(--ui);color:var(--acc)}
+.tools .t-card .go i{font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--sky2);transition:transform .4s,background .3s}
+a.t-card:hover .go i{background:var(--acc);color:#fff;transform:rotate(-45deg)}
+.tools .t-card.feature{background:var(--ink);border-color:var(--ink);color:#fff}
+.tools .t-card.feature p{color:#b9c2d2}
+.tools .t-card.feature .go{color:#fff}
+.tools .t-card.feature .go i{background:rgba(255,255,255,.12)}
+.tools .t-card .shot{border-radius:10px;overflow:hidden;background:var(--paper);border:1px solid var(--line);aspect-ratio:16/9;display:grid;place-items:center}
+.tools .t-card.feature .shot{background:#26324a;border-color:#33405a}
+
+/* numbered tabbed list (01 / 02 / 03) */
+.tools .t-steps{display:grid;gap:0;counter-reset:s}
+.tools .t-steps li{list-style:none;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-top:1px solid var(--line);line-height:1.6;color:var(--muted)}
+.tools .t-steps li::before{counter-increment:s;content:counter(s,decimal-leading-zero);font:600 .7rem/1.9 var(--ui);color:var(--ink)}
+.tools .t-steps li b{color:var(--ink)}
+
+/* form controls */
+.tools .t-field{display:grid;gap:7px}
+.tools .t-field label{font:600 .74rem/1.2 var(--ui);color:var(--ink)}
+.tools .t-input,.tools select.t-input{font:inherit;font-size:.95rem;width:100%;padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:#fff;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
+.tools .t-input:focus{border-color:var(--acc);box-shadow:0 0 0 3px var(--sky)}
+.tools .t-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;font:600 .85rem/1 var(--ui);cursor:pointer;transition:background .25s,color .25s,border-color .25s;white-space:nowrap}
+.tools .t-btn:hover{background:var(--acc);border-color:var(--acc)}
+.tools .t-btn.ghost{background:transparent;color:var(--ink);border-color:var(--line2)}
+.tools .t-btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.tools .t-btn[disabled]{opacity:.45;cursor:not-allowed}
+.tools .t-btn.sm{padding:8px 12px;font-size:.76rem}
+.tools .t-seg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:#ebe8e1;flex-wrap:wrap}
+.tools .t-seg button{border:0;background:none;padding:8px 14px;border-radius:999px;font:600 .78rem/1 var(--ui);color:var(--muted);cursor:pointer}
+.tools .t-seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.tools .t-note{border:1px solid var(--line);border-left:3px solid var(--acc);background:#fff;border-radius:10px;padding:14px 16px;font-size:.88rem;line-height:1.6;color:var(--muted)}
+.tools .t-note b{color:var(--ink)}
+.tools .t-empty{padding:40px 16px;text-align:center;color:var(--muted)}
+
+/* the scout page (made in another session) uses race tokens; make it sit on paper */
+.tools .sc-tabs,.tools .sc-progs{border-radius:999px;background:#ebe8e1}
+.tools .sc-tabs button,.tools .sc-progs button{border-radius:999px;font-family:var(--ui);letter-spacing:.04em}
+.tools .sc-note{border-radius:10px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--acc)}
+.tools .sc-h{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:0;font-size:1.8rem;border-bottom-width:1px;border-color:var(--line2)}
+
+/* keep the shared race nav legible on paper */
+.tools nav.top .nav-in{background:rgba(255,255,255,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 0 1px var(--line)}
+.tools .nextband{display:none}
+.tools [hidden]{display:none!important}
+
+/* match the home page: soft rounded serif, same blue-tinted background */
+.tools .t-title,.tools .t-h2,.tools .t-card h3,.tools .sc-h{font-variation-settings:"SOFT" 100;font-weight:600;letter-spacing:-.01em}
+.tools .t-title .pill{background:#cfe1ff}
+.tools .t-seg{background:#e8edf7}
+.tools .t-kick b{border-radius:999px}
+
+/* no ruled side rails or section lines: same calm layout as the rest of the site */
+.tools .t-frame{border-left:0;border-right:0}
+.tools .t-rule{border-top:0}

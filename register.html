@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://*.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://*.list-manage.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register · Coast 2 Coast Robotics</title>
+<meta name="description" content="Register for Coast 2 Coast Robotics competition bootcamps, STEAM camps and weekend robotics classes in Bayside and Mineola, NY.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coast 2 Coast Robotics">
+<meta property="og:title" content="Register · Coast 2 Coast Robotics">
+<meta property="og:description" content="Register for Coast 2 Coast Robotics competition bootcamps, STEAM camps and weekend robotics classes in Bayside and Mineola, NY.">
+<meta property="og:url" content="https://c2crobotics.com/register.html">
+<meta property="og:image" content="https://c2crobotics.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://c2crobotics.com/register.html">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Inter:wght@400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="register" class="race">
+<main id="content">
+
+<header class="phead on-dark">
+  <div class="bgimg"><img style="object-position:45% 50%" src="assets/img/gallery/md/worlds-iq-143.webp" srcset="assets/img/gallery/sm/worlds-iq-143.webp 640w, assets/img/gallery/md/worlds-iq-143.webp 1100w" sizes="(max-width:900px) calc(100vw - 32px), 440px" alt=""></div>
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="crumb mono fade-up"><a href="index.html" data-i18n="nav.home">Home</a><span>/</span><span data-i18n="nav.register">Register</span></div>
+    <h1 class="d"><span class="split-line"><span data-i18n="rg.l1">Claim your</span></span><span class="split-line"><span class="volt-text" data-i18n="rg.l2">spot.</span></span></h1>
+    <p class="lead fade-up d1" data-i18n="rg.lead">Four quick steps. We'll confirm your spot and next steps by email within two business days.</p>
+  </div>
+</header>
+
+<section class="sec">
+  <div class="wrap reg">
+    <aside>
+      <ol class="reg-steps" id="regSteps" aria-label="Registration steps">
+        <li class="on" aria-current="step" data-i18n="rg.s1">Program</li><li data-i18n="rg.s2">Student</li><li data-i18n="rg.s3">Parent</li><li data-i18n="rg.s4">Review</li>
+      </ol>
+      <div class="reg-side"><span data-i18n="rg.help">Questions? Call</span> <b>Bayside 646-799-3980</b> · <b>Mineola 516-899-8886</b> <span data-i18n="rg.or">or email</span> <a class="blue" href="mailto:info@c2crobotics.com">info@c2crobotics.com</a></div>
+    </aside>
+
+    <form class="reg-card" id="regForm" novalidate>
+        <div class="reg-lang"><button type="button" id="regLang" lang="zh">切换到中文</button></div>
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <!-- STEP 1 -->
+      <div class="reg-pane on" data-step="0">
+        <h2 data-i18n="rg.p1t">Choose a program</h2>
+        <p class="lead" data-i18n="rg.p1p">Pick a location, then the class or camp.</p>
+        <div class="pk-filters">
+          <p class="pk-lbl" id="lblLoc" data-i18n="st.qLoc">Location</p>
+          <div class="seg" id="regLoc" role="group" aria-labelledby="lblLoc"><button type="button" class="on" data-v="Bayside" data-i18n="loc.bayside">Bayside</button><button type="button" data-v="Mineola" data-i18n="loc.mineola">Mineola</button></div>
+          <p class="pk-lbl" id="lblSem" data-i18n="rg.semL">Semester</p>
+          <div class="seg" id="regSeason" role="group" aria-labelledby="lblSem"><button type="button" data-v="fall" data-i18n="rg.fall">Fall Semester 2026</button><button type="button" data-v="winter" data-i18n="rg.winter">Winter Semester 2027</button><button type="button" class="on" data-v="summer" data-i18n="rg.summer">Summer 2027</button></div>
+        </div>
+        <p class="pk-note" id="winterNote" data-i18n="rg.winterNote" hidden>Winter classes use the same weekly times. Start date confirmed by email.</p>
+        <div class="field full" style="margin-top:18px" id="f-course">
+          <div class="pk-grid" id="courseOpts" role="radiogroup" aria-label="Program"></div>
+          <span class="msg" data-i18n="rg.eCourse">Please choose a program.</span>
+        </div>
+        <div class="fgrid" style="margin-top:18px">
+          <div class="field" id="f-session"><label for="session"><span data-i18n="rg.session">Session</span> <i>*</i></label><select id="session" name="session" required></select><span class="msg" data-i18n="rg.eReq">Required</span></div>
+          
+        </div>
+        <div class="field full" id="f-weeks" hidden style="margin-top:18px">
+          <label><span data-i18n="rg.weeks">Choose camp weeks</span> <i>*</i></label>
+          <div class="wk-pick" id="weekOpts" role="group" aria-label="Camp weeks"></div>
+          <p class="wk-total" id="weekTotal" aria-live="polite"></p>
+          <span class="msg" data-i18n="rg.eWeeks">Please choose at least one week.</span>
+        </div>
+        <p class="wait-note" id="soonNote" hidden data-i18n="rg.soonNote">Summer 2027: dates coming soon. Send this form and we'll email you as soon as they're set.</p>
+        <p class="wait-note" id="waitNote" hidden data-i18n="rg.waitNote">This class is full right now. You can still join the waitlist and we'll email you as soon as a spot opens.</p>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="reg-pane" data-step="1">
+        <h2 data-i18n="rg.p2t">About the student</h2>
+        <p class="lead" data-i18n="rg.p2p">Tell us who's joining.</p>
+        <div class="fgrid">
+          <div class="field"><label for="sFirst"><span data-i18n="rg.first">First name</span> <i>*</i></label><input id="sFirst" name="studentFirst" autocomplete="off" required><span class="msg" data-i18n="rg.eReq">Required</span></div>
+          <div class="field"><label for="sLast"><span data-i18n="rg.last">Last name</span> <i>*</i></label><input id="sLast" name="studentLast" autocomplete="off" required><span class="msg" data-i18n="rg.eReq">Required</span></div>
+          <div class="field"><label for="grade"><span data-i18n="rg.grade">Current grade</span> <i>*</i></label><select id="grade" name="grade" required></select><span class="msg" data-i18n="rg.eReq">Required</span><p class="wait-note" id="gradeWarn" role="status" hidden></p></div>
+          <div class="field" id="f-dob"><label for="dobM" data-i18n="rg.dob">Date of birth</label><div class="dob" id="dobPick"><select id="dobM" aria-label="Month"></select><select id="dobD" aria-label="Day"></select><select id="dobY" aria-label="Year"></select></div><input type="hidden" id="dob" name="dob"><div class="msg" id="dobMsg" role="alert"></div></div>
+          <div class="field full"><label for="school" data-i18n="rg.school">School</label><input id="school" name="school"></div>
+          <div class="field full"><label data-i18n="rg.exp">Robotics experience</label>
+            <div class="seg" id="expSeg" role="group" aria-label="Experience"><button type="button" class="on" data-v="None" data-i18n="rg.exp0">New to robotics</button><button type="button" data-v="Some" data-i18n="rg.exp1">Some classes</button><button type="button" data-v="Competition" data-i18n="rg.exp2">Has competed</button></div></div>
+          <div class="field full"><label for="notes" data-i18n="rg.notes">Anything our coaches should know</label><textarea id="notes" name="notes" aria-describedby="notesHint" data-i18n-ph="rg.notesPh" placeholder="Learning style, friends in the class, questions (optional)"></textarea><small class="hint" id="notesHint" data-i18n="rg.notesHint">Please don't include medical details here. After enrollment we'll ask about allergies and health needs directly.</small></div>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="reg-pane" data-step="2">
+        <h2 data-i18n="rg.p3t">Parent / guardian</h2>
+        <p class="lead" data-i18n="rg.p3p">Where we'll send the confirmation.</p>
+        <div class="fgrid">
+          <div class="field"><label for="pName"><span data-i18n="rg.pname">Full name</span> <i>*</i></label><input id="pName" name="parentName" autocomplete="name" required><span class="msg" data-i18n="rg.eReq">Required</span></div>
+          <div class="field"><label for="rel" data-i18n="rg.rel">Relationship</label><select id="rel" name="relationship"><option value="Parent" data-i18n="rg.rel1">Parent</option><option value="Guardian" data-i18n="rg.rel2">Guardian</option><option value="Other" data-i18n="rg.rel3">Other</option></select></div>
+          <div class="field"><label for="email"><span data-i18n="rg.email">Email</span> <i>*</i></label><input id="email" name="email" type="email" autocomplete="email" required><span class="msg" data-i18n="rg.eEmail">Enter a valid email</span></div>
+          <div class="field"><label for="phone"><span data-i18n="rg.phone">Mobile phone</span> <i>*</i></label><input id="phone" name="phone" type="tel" autocomplete="tel" required><span class="msg" data-i18n="rg.ePhone">Enter a valid phone number</span></div>
+          <div class="field"><label data-i18n="rg.lang">Preferred language</label>
+            <div class="seg" id="langSeg" role="group" aria-label="Preferred language"><button type="button" class="on" data-v="English">English</button><button type="button" data-v="中文">中文</button></div></div>
+          <div class="field"><label for="wechat" data-i18n="rg.wechat">WeChat ID (optional)</label><input id="wechat" name="wechat"></div>
+          <div class="field full"><label for="heard" data-i18n="rg.heard">How did you hear about us?</label><select id="heard" name="heard"><option value="" data-i18n="rg.choose">Choose one</option><option value="Friend or family" data-i18n="rg.h1">Friend or family</option><option value="School" data-i18n="rg.h2">School</option><option value="Competition" data-i18n="rg.h3">At a competition</option><option value="Social media" data-i18n="rg.h4">Social media</option><option value="WeChat" data-i18n="rg.h5">WeChat</option><option value="Search" data-i18n="rg.h6">Online search</option></select></div>
+        </div>
+      </div>
+
+      <!-- STEP 4 -->
+      <div class="reg-pane" data-step="3">
+        <h2 data-i18n="rg.p4t">Review & submit</h2>
+        <p class="lead" data-i18n="rg.p4p">Check everything looks right.</p>
+        <dl class="review" id="review"></dl>
+        <div class="toggles" style="margin-top:22px">
+          <button type="button" class="switch" role="switch" aria-checked="false" id="tPhoto"><span data-i18n="rg.photo">OK to include my child in team photos on the website and social media</span><span class="track"></span></button>
+          <button type="button" class="switch" role="switch" aria-checked="false" id="tNews"><span data-i18n="rg.news">Send me competition results and program news</span><span class="track"></span></button>
+          <button type="button" class="switch" role="switch" aria-checked="false" id="tAgree"><span><span data-i18n="rg.agree">I agree to the</span> <a href="privacy.html" target="_blank" data-i18n="foot.privacy">Privacy & Terms</a> <i class="blue">*</i></span><span class="track"></span></button>
+        </div>
+        <p class="field err" id="agreeErr" style="display:none" aria-live="polite"><span class="msg" style="display:block" data-i18n="rg.eAgree">Please agree to continue.</span></p>
+        <p class="consent" data-i18n="rg.photoNote">Photo permission is optional and starts off. You can change it any time by emailing us.</p>
+        <p class="consent" data-i18n="rg.consent">Submitting reserves a spot request; it isn't a payment. Weekly classes run as 15-week semesters. We'll confirm availability and schedule by email.</p>
+        <p class="tu-line"><span data-i18n="tu.line">Tuition reflects small groups and coached lab time. We walk every family through it in person at a tour.</span> <a href="start.html#tour" data-i18n="tu.tour">Schedule a tour</a></p>
+      </div>
+
+      <!-- DONE -->
+      <div class="reg-pane" data-step="4">
+        <div class="reg-done"><div class="ok">✓</div><h2 data-i18n="rg.doneT">You're in the queue!</h2><p class="lead" style="margin:10px auto 0" id="doneMsg" data-i18n="rg.doneP">Thanks! We'll email you within two business days to confirm.</p>
+          <div class="hero-ctas" style="justify-content:center"><a href="index.html" class="btn btn-ghost"><span data-i18n="rg.home">Back to home</span> <span class="arr">→</span></a><a href="trophies.html" class="btn btn-primary"><span data-i18n="cta.trophies">See the trophy room</span> <span class="arr">→</span></a></div>
+          <div class="ref-box" id="refBox"><b data-i18n="rf.t">Know a family who would love this?</b><p data-i18n="rf.p">Share your link. When they register, we'll know you sent them.</p>
+            <div class="ref-row"><input id="refLink" readonly aria-label="Your share link"><button type="button" class="btn btn-primary btn-sm" id="refCopy"><span data-i18n="rf.copy">Copy link</span></button><button type="button" class="btn btn-ghost btn-sm" id="refShare" hidden><span data-i18n="rf.share">Share</span> <span class="arr">↗</span></button></div></div>
+          <div class="pay-box" id="payBox" hidden><b data-i18n="pay.t">Ready to pay?</b><p data-i18n="pay.p">You can pay securely online now, or wait for our confirmation email first. Either is fine.</p>
+            <a class="btn btn-primary" id="payLink" target="_blank" rel="noopener"><span data-i18n="pay.b">Pay online</span> <span class="arr">↗</span></a><small id="payBy"></small></div></div>
+      </div>
+
+      <p class="reg-alert" id="regAlert" role="alert" hidden></p>
+      <div class="reg-nav" id="regNav">
+        <button type="button" class="btn btn-ghost" id="back" style="visibility:hidden"><span class="arr" style="transform:rotate(180deg)">→</span> <span data-i18n="rg.back">Back</span></button>
+        <button type="submit" class="btn btn-primary" id="next"><span id="nextLbl" data-i18n="rg.next">Continue</span> <span class="arr">→</span></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<script src="assets/data.js"></script>
+<script src="assets/robotevents.js"></script>
+<script src="assets/i18n.js"></script>
+<script>
+/* Registration form — runs before main.js renders so main.js can call C2C_REG.render() on language change */
+(()=>{
+const D=window.C2C,$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ZH=window.C2C_ZH||{};
+const lang=()=>{try{return localStorage.getItem('c2c-lang')||'en'}catch(e){return'en'}};
+const t=(k,en)=>lang()==='zh'&&ZH[k]!=null?ZH[k]:en;
+/* Form language button: flips the whole site between English and Chinese (same as the EN / 中文 switch in the header). */
+(()=>{const b=document.getElementById('regLang');if(!b)return;
+  const zh=()=>{try{return localStorage.getItem('c2c-lang')==='zh'}catch(e){return false}};
+  const upd=()=>{const z=zh();b.textContent=z?'Switch to English':'切换到中文';b.lang=z?'en':'zh'};
+  b.onclick=()=>{const t=document.querySelector('.lang button[data-lang="'+(zh()?'en':'zh')+'"]');if(t)t.click();setTimeout(()=>{upd();if(window.C2C_DOBOK&&document.getElementById('f-dob').classList.contains('err'))window.C2C_DOBOK()},80)};
+  document.addEventListener('click',e=>{if(e.target.closest('.lang button'))setTimeout(upd,80)});upd();
+})();
+/* Date of birth: Month / Day / Year dropdowns that fill the hidden #dob as YYYY-MM-DD. */
+(()=>{const M=document.getElementById('dobM'),Dd=document.getElementById('dobD'),Y=document.getElementById('dobY'),out=document.getElementById('dob');if(!M)return;
+  const zhL=()=>{try{return localStorage.getItem('c2c-lang')==='zh'}catch(e){return false}};
+  const EN=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const yr=new Date().getFullYear(),p2=n=>String(n).padStart(2,'0');
+  const opt=(v,t,sel)=>'<option value="'+v+'"'+(sel?' selected':'')+'>'+t+'</option>';
+  const fill=()=>{const z=zhL(),m=M.value,d=Dd.value,y=Y.value;
+    M.innerHTML=opt('',z?'月':'Month')+EN.map((n,i)=>opt(p2(i+1),z?(i+1)+'月':n,m===p2(i+1))).join('');
+    const days=m?new Date(+(y||2000),+m,0).getDate():31;
+    let ds='';for(let i=1;i<=days;i++)ds+=opt(p2(i),z?i+'日':i,d===p2(i));Dd.innerHTML=opt('',z?'日':'Day')+ds;
+    let ys='';for(let k=yr-2;k>=yr-23;k--)ys+=opt(k,z?k+'年':k,y===String(k));Y.innerHTML=opt('',z?'年':'Year')+ys;
+    [[M,'出生月份','Birth month'],[Dd,'出生日期','Birth day'],[Y,'出生年份','Birth year']].forEach(([el,cn,en])=>el.setAttribute('aria-label',z?cn:en));
+    out.value=M.value&&Dd.value&&Y.value?Y.value+'-'+M.value+'-'+Dd.value:''};
+  [M,Dd,Y].forEach(s=>s.addEventListener('change',()=>{fill();if(document.getElementById('f-dob').classList.contains('err'))window.C2C_DOBOK()}));fill();
+  document.addEventListener('click',e=>{if(e.target.closest('.lang button'))setTimeout(fill,80)});
+})();
+const form=$('#regForm'),panes=$$('.reg-pane'),steps=$$('#regSteps li');
+let step=0, loc='Bayside', exp='None', plang='English';
+const QS=new URLSearchParams(location.search),pre=QS.get('course');
+/* weekly classes run by term; in the last 3 weeks of fall the page opens on winter. "season=fall" links mean weekly classes. */
+const TERM=C2C_TERM(),SEM=Object.fromEntries(D.semesters.map(s=>[s.key,s])),today=new Date().toLocaleDateString('en-CA'),Q=QS.get('season');
+let season=Q==='fall'||Q==='weekly'?TERM.key:Q==='winter'||Q==='summer'?Q:TERM.key==='winter'&&today<=TERM.to?'winter':'summer';
+const preId=pre&&pre.replace(/^fall-/,TERM.key+'-');
+if(['Bayside','Mineola'].includes(QS.get('loc')))loc=QS.get('loc');
+/* weekly classes (data.js weekly): one choice per class + grade band; its day/time slots become the sessions */
+const weekly=term=>{const m=new Map();(D.weekly||[]).forEach(([sub,name,g,time,l])=>{const k=[l,name,g].join('|');if(!m.has(k))m.set(k,{id:term+'-'+k.toLowerCase().replace(/[^a-z0-9]+/g,'-'),term,loc:l,t:name,sub,g,price:((D.classes||{})[name]||{}).price||0,sessions:[]});m.get(k).sessions.push(time)});return[...m.values()]};
+const WEEKLY=[...weekly('fall'),...weekly('winter')];
+const ALL=()=>D.courses.concat(WEEKLY), byId=id=>ALL().find(c=>c.id===id);
+if(preId){const c=byId(preId);if(c){loc=c.loc;season=c.term||'summer'}}
+const GRADES=['Pre-K','K','1','2','3','4','5','6','7','8','9','10','11','12','College'];
+
+/* one program card: tags, name, session chips (they set #session once the card is picked) and the price */
+function card(c,sel){const z=lang()==='zh',id=esc(c.id),SUB={Robotics:'机器人',Programming:'编程',Design:'设计与制造','Competition Math':'竞赛数学'};
+  const tags=c.term?[z?(SUB[c.sub]||c.sub):c.sub,z?c.g+' 年级':'Grades '+c.g]:[t('ctype.'+c.k,c.type),t('g.'+c.g,c.g)];
+  const days=c.term?'':String(t('c.'+c.id+'.s',c.s)).split(' · ')[0];
+  const p=c.term&&((D.classes||{})[c.t]||{}).price,n=(D.weeklyNote||{}).classes||15,m=(D.weeklyNote||{}).minutes||90;
+  const price=p?`<strong>$${(p*n).toLocaleString('en-US')} <span>/ ${z?'学期':'semester'}</span></strong><small>${z?`${n} 节课 · 每节 ${m} 分钟 · 每节 $${p}`:`${n} classes · ${m} min · $${p} per class`}</small>`:`<small class="pk-tbc">${z?'学费：参观时详谈':'Tuition covered at a tour'}</small>`;
+  return`<div class="pk" data-id="${id}"><input type="radio" name="course" id="pk-${id}" value="${id}" aria-describedby="pkp-${id}" ${c.id===sel?'checked':''}>
+    <label class="pk-main" for="pk-${id}">${window.C2C_SEATHTML?C2C_SEATHTML(c.id):''}<span class="pk-tags">${tags.map(x=>`<span>${esc(x)}</span>`).join('')}</span><b>${esc(c.term?C2C_CLS(c.t).name:t('c.'+c.id+'.t',c.t))}</b>${days&&!/^(Full|全天)/.test(days)?`<span class="pk-days">${esc(days)}</span>`:''}</label>
+    <div class="pk-times" role="group" aria-label="${z?'上课时间':'Session times'}">${c.sessions.map(v=>`<button type="button" class="pk-time" data-s="${esc(v)}" aria-pressed="false" disabled>${esc(z?C2C_ZHT(v):v)}</button>`).join('')}</div>
+    <p class="pk-hint">${z?'请选择一个时间':'Choose one time'}</p>
+    <div class="pk-price" id="pkp-${id}">${price}</div></div>`}
+function renderCourses(){
+  const sel=(form.querySelector('input[name=course]:checked')||{}).value||preId;
+  $('#winterNote').hidden=season!=='winter';
+  $('#courseOpts').innerHTML=(season==='summer'?D.courses:WEEKLY.filter(c=>c.term===season)).filter(c=>c.loc===loc).map(c=>card(c,sel)).join('');
+  renderSessions();
+}
+/* chips follow the picked card and the #session value */
+function syncChips(){const id=(form.querySelector('input[name=course]:checked')||{}).value,v=$('#session').value;
+  $$('#courseOpts .pk').forEach(el=>{const on=el.dataset.id===id,chips=[...el.querySelectorAll('.pk-time')];
+    chips.forEach(b=>{b.disabled=!(on&&chips.length>1);b.setAttribute('aria-pressed',on&&b.dataset.s===v)});
+    el.classList.toggle('need',on&&chips.length>1&&!v)})}
+function renderSessions(){
+  const id=(form.querySelector('input[name=course]:checked')||{}).value, c=byId(id), s=$('#session'), cur=s.value;
+  s.innerHTML=`<option value="">${t('rg.choose','Choose one')}</option>`+(c?c.sessions.map(v=>`<option value="${v}" ${v===cur?'selected':''}>${lang()==='zh'?C2C_ZHT(v):v}</option>`).join(''):'');
+  if(c&&c.sessions.length===1)s.value=c.sessions[0];
+  if(s.value)$('#f-session').classList.remove('err');
+  syncChips();
+  renderWeeks();
+}
+/* camp week picker (data.js campWeeks) and waitlist note */
+const curCourse=()=>byId((form.querySelector('input[name=course]:checked')||{}).value);
+const isWait=()=>{const c=curCourse();const st=c&&window.C2C_SEAT&&C2C_SEAT(c.id);return!!(st&&st.full)};
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const md=d=>lang()==='zh'?`${d.getUTCMonth()+1}月${d.getUTCDate()}日`:`${MON[d.getUTCMonth()]} ${d.getUTCDate()}`;
+const weekList=()=>{const c=curCourse(),W=(D.campWeeks||{}).weeks||[];if(!c||c.k!=='camp')return[];
+  const today=new Date().toLocaleDateString('en-CA');return W.filter(w=>w&&/^\d{4}-\d{2}-\d{2}$/.test(w.start)&&(!w.loc||w.loc===c.loc)&&w.start>=today)};
+function renderWeeks(){const W=weekList(),box=$('#f-weeks'),picked=new Set($$('#weekOpts input:checked').map(i=>i.value));
+  box.hidden=!W.length;
+  $('#weekOpts').innerHTML=W.map(w=>{const a=new Date(w.start+'T12:00:00Z'),b=new Date(a);b.setUTCDate(a.getUTCDate()+4);
+    return`<label class="wk"><input type="checkbox" value="${w.start}" ${picked.has(w.start)?'checked':''}><span><b>${md(a)} – ${md(b)}</b>${w.skip?`<small>${lang()==='zh'?'休息：':'No camp '}${esc(w.skip)}</small>`:''}</span></label>`}).join('');
+  weekTotal();$('#waitNote').hidden=!isWait();
+  const c=curCourse();$('#soonNote').hidden=!(c&&!c.term&&(c.k!=='camp'||!W.length));gradeWarn()}
+/* gentle warning only: the chosen grade is outside the class's grade range */
+function gradeWarn(){const el=$('#gradeWarn'),c=curCourse(),v=$('#grade').value,m=c&&String(c.g).match(/(Pre-K|K|\d+)\s*[–-]\s*(\d+)/);
+  const n=x=>x==='Pre-K'?-1:x==='K'?0:x==='College'?13:+x,out=!!(m&&v)&&(n(v)<n(m[1])||n(v)>n(m[2]));el.hidden=!out;
+  if(out){const g=m[1]+'–'+m[2];el.textContent=lang()==='zh'?`此课程面向 ${g} 年级。确定要选吗？`:`This class is for grades ${g}. Are you sure?`}}
+function weekTotal(){const n=$$('#weekOpts input:checked').length,zh=lang()==='zh';
+  $('#weekTotal').textContent=!n?'':(zh?`已选 ${n} 周`:`${n} week${n>1?'s':''} chosen`)}
+document.addEventListener('change',e=>{if(e.target.closest('#weekOpts')){weekTotal();$('#f-weeks').classList.remove('err')}});
+document.addEventListener('c2c-seats',()=>{renderCourses();if(step===3)review()});
+function renderGrades(){const g=$('#grade'),cur=g.value;g.innerHTML=`<option value="">${t('rg.choose','Choose one')}</option>`+GRADES.map(x=>`<option value="${x}" ${x===cur?'selected':''}>${x==='K'?t('rg.kinder','Kindergarten'):x==='College'?t('grades.vexu','College'):x==='Pre-K'?(lang()==='zh'?'学前班':'Pre-K'):lang()==='zh'?x+' 年级':'Grade '+x}</option>`).join('')}
+form.addEventListener('change',e=>{if(e.target.name==='course'){renderSessions();$('#f-course').classList.remove('err')}if(e.target.id==='grade')gradeWarn();if(e.target.id==='session'){if(e.target.value)$('#f-session').classList.remove('err');syncChips()}});
+$('#courseOpts').addEventListener('click',e=>{const b=e.target.closest('.pk-time');if(!b||b.disabled)return;$('#session').value=b.dataset.s;$('#f-session').classList.remove('err');syncChips()});
+
+function seg(el,cb){el.insertAdjacentHTML('afterbegin','<span class="thumb"></span>');const pr=()=>el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.classList.contains('on')));pr();el.addEventListener('click',()=>setTimeout(pr));const place=()=>{const b=el.querySelector('button.on'),th=el.querySelector('.thumb');if(b){th.style.width=b.offsetWidth+'px';th.style.transform=`translateX(${b.offsetLeft}px)`}};
+  el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));place();cb(b.dataset.v)});requestAnimationFrame(place);addEventListener('resize',place);el._place=place}
+seg($('#regLoc'),v=>{loc=v;renderCourses()});
+if(today>SEM.fall.to)$('#regSeason [data-v=fall]').remove();
+$$('#regSeason button').forEach(b=>b.classList.toggle('on',b.dataset.v===season));
+seg($('#regSeason'),v=>{season=v;renderCourses()});
+$$('#regLoc button').forEach(b=>b.classList.toggle('on',b.dataset.v===loc));
+seg($('#expSeg'),v=>exp=v); seg($('#langSeg'),v=>plang=v);
+$$('.toggles .switch').forEach(s=>s.onclick=e=>{if(e.target.closest('a'))return;s.setAttribute('aria-checked',s.getAttribute('aria-checked')!=='true');if(s.id==='tAgree')$('#agreeErr').style.display='none'});
+
+const req=(id,ok)=>{const el=document.getElementById(id),f=el.closest('.field');f.classList.toggle('err',!ok);mark(el,f,ok);return ok};
+/* screen readers: a failed field is aria-invalid and points at its message */
+function mark(el,f,ok){const m=f.querySelector('.msg');if(m){if(!m.id)m.id=(el.id||'f')+'Msg';const d=(el.getAttribute('aria-describedby')||'').split(' ').filter(x=>x&&x!==m.id);if(!ok)d.push(m.id);d.length?el.setAttribute('aria-describedby',d.join(' ')):el.removeAttribute('aria-describedby')}
+  ok?el.removeAttribute('aria-invalid'):el.setAttribute('aria-invalid','true')}
+/* Date of birth is optional. If given, it must be complete and the student must be 3 to 22 years old today:
+   pre-K (about 3-4) up to a college sophomore (about 19-20), with a little leeway either side. */
+window.C2C_DOBOK=()=>{const f=$('#f-dob'),msg=$('#dobMsg'),z=(()=>{try{return localStorage.getItem('c2c-lang')==='zh'}catch(e){return false}})();
+  const parts=[$('#dobM').value,$('#dobD').value,$('#dobY').value],n=parts.filter(Boolean).length;let err='';
+  if(n&&n<3)err=z?'请选择完整的出生日期（月、日、年）。':'Please pick the month, day and year.';
+  else if(n===3){const b=new Date(+parts[2],+parts[0]-1,+parts[1]),t=new Date();
+    let age=t.getFullYear()-b.getFullYear();if(t.getMonth()<b.getMonth()||(t.getMonth()===b.getMonth()&&t.getDate()<b.getDate()))age--;
+    if(age<3||age>22)err=z?'请检查出生日期：学员年龄应在 3 到 22 岁之间（学前班至大学二年级）。':'Please check the date of birth: students are usually 3 to 22 years old (pre-K to college sophomore).'}
+  f.classList.toggle('err',!!err);msg.textContent=err;return !err};
+function validate(i){
+  let ok=true;
+  if(i===0){const c=form.querySelector('input[name=course]:checked');$('#f-course').classList.toggle('err',!c);ok=!!c&&ok;ok=req('session',!!$('#session').value)&&ok;if(weekList().length){const w=$$('#weekOpts input:checked').length>0;$('#f-weeks').classList.toggle('err',!w);ok=w&&ok}}
+  if(i===1){ok=req('sFirst',$('#sFirst').value.trim().length>0)&&ok;ok=req('sLast',$('#sLast').value.trim().length>0)&&ok;ok=req('grade',!!$('#grade').value)&&ok;ok=window.C2C_DOBOK()&&ok}
+  if(i===2){ok=req('pName',$('#pName').value.trim().length>1)&&ok;ok=req('email',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('#email').value.trim()))&&ok;ok=req('phone',$('#phone').value.replace(/\D/g,'').length>=10)&&ok}
+  if(i===3){const a=$('#tAgree').getAttribute('aria-checked')==='true';$('#agreeErr').style.display=a?'none':'block';ok=a}
+  const al=$('#regAlert'),n=$$('.reg-pane.on .err').length;
+  if(!ok){al.hidden=false;al.textContent=lang()==='zh'?`请检查标红的 ${Math.max(n,1)} 项内容。`:`Please check the ${Math.max(n,1)} highlighted item${n>1?'s':''}.`;
+    const f=form.querySelector('.reg-pane.on .err input,.reg-pane.on .err select');if(f)f.focus()}
+  else{al.hidden=true;al.textContent=''}
+  return ok;
+}
+let refCode='';
+function data(){const c=byId((form.querySelector('input[name=course]:checked')||{}).value)||{};
+  const wk=$$('#weekOpts input:checked').map(i=>i.value);
+  if(!refCode)refCode=window.C2C_REF?C2C_REF.make():'';
+  return {waitlist:isWait(),campWeeks:wk.join(', '),referralCode:refCode,program:c.term?`${c.loc} ${((D.classes||{})[c.t]||{}).n||c.t} (${SEM[c.term].label}, grades ${c.g})`:`${c.loc} ${c.t}`,programId:c.id,price:c.term?C2C_TUITION(c.t,true):'',location:c.loc,session:$('#session').value,
+    student:`${$('#sFirst').value.trim()} ${$('#sLast').value.trim()}`,grade:$('#grade').value,dob:$('#dob').value,school:$('#school').value.trim(),experience:exp,notes:$('#notes').value.trim(),
+    parent:$('#pName').value.trim(),relationship:$('#rel').value,email:$('#email').value.trim(),phone:$('#phone').value.trim(),language:plang,wechat:$('#wechat').value.trim(),heardFrom:$('#heard').value,
+    photoConsent:$('#tPhoto').getAttribute('aria-checked')==='true',newsletter:$('#tNews').getAttribute('aria-checked')==='true',submittedAt:new Date().toISOString()}}
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+/* the Review step shows each answer in the page language (the data sent to C2C stays in English) */
+function progLabel(){const c=curCourse();if(!c)return'';if(lang()!=='zh')return data().program;
+  const SUB={Robotics:'机器人',Programming:'编程',Design:'设计与制造','Competition Math':'竞赛数学'},L={Bayside:'Bayside',Mineola:'Mineola'};
+  return c.term?`${L[c.loc]} ${C2C_CLS(c.t).name}（${SEM[c.term].zhLabel} · ${c.g} 年级）`:`${L[c.loc]} ${t('c.'+c.id+'.t',c.t)}`}
+function review(){const d=data(),zh=lang()==='zh',EXP={None:'rg.exp0',Some:'rg.exp1',Competition:'rg.exp2'},REL={Parent:'rg.rel1',Guardian:'rg.rel2',Other:'rg.rel3'};
+  const ses=zh?C2C_ZHT(d.session):d.session;
+  const tu=curCourse()&&curCourse().term?C2C_TUITION(curCourse().t):'';
+  const rows=[['rg.s1','Program',progLabel()],['rg.session','Session',ses],...(curCourse()&&curCourse().term==='winter'?[['rg.start','Start date',t('rg.startTbc','Start date confirmed by email')]]:[]),...(d.campWeeks?[['rg.weeks','Camp weeks',d.campWeeks]]:[]),...(d.waitlist?[['rg.waitT','Status',t('rg.waitS','Waitlist (class is full)')]]:[]),...(tu?[['pr.sem','Semester tuition',tu.replace(/^(Semester tuition: |学期学费：)/,'')]]:[]),['rg.s2','Student',`${d.student} · ${($('#grade').selectedOptions[0]||{}).text||d.grade}`],['rg.school','School',d.school||'—'],['rg.exp','Robotics experience',t(EXP[d.experience],d.experience)],['rg.s3','Parent',`${d.parent}（${t(REL[d.relationship],d.relationship)}）`.replace(/（(.*)）$/,zh?'（$1）':' ($1)')],['rg.email','Email',d.email],['rg.phone','Mobile phone',d.phone],['rg.lang','Preferred language',zh&&d.language==='English'?'英语':d.language]];
+  $('#review').innerHTML=rows.map(([k,en,v])=>`<div><dt>${t(k,en)}</dt><dd>${esc(v)}</dd></div>`).join('')}
+function go(i){const moved=i!==step;step=i;panes.forEach((p,j)=>p.classList.toggle('on',j===i));steps.forEach((s,j)=>{s.classList.toggle('on',j===i);s.classList.toggle('done',j<i);j===i?s.setAttribute('aria-current','step'):s.removeAttribute('aria-current')});
+  $('#regAlert').hidden=true;if(moved){const h=panes[i].querySelector('h2');if(h){h.tabIndex=-1;setTimeout(()=>h.focus({preventScroll:true}),50)}}
+  $('#back').style.visibility=i>0&&i<4?'visible':'hidden';$('#regNav').style.display=i===4?'none':'flex';
+  const lbl=$('#nextLbl');lbl.dataset.i18n=i===3?'rg.submit':'rg.next';lbl.dataset.en=i===3?'Submit registration':'Continue';lbl.textContent=i===3?(isWait()?t('rg.joinWait','Join the waitlist'):t('rg.submit','Submit registration')):t('rg.next','Continue');
+  if(i===3)review();if(i>0)$('#regForm').scrollIntoView({behavior:'smooth',block:'start'});
+  gradeWarn();panes[i].querySelectorAll('.seg').forEach(s=>s._place&&requestAnimationFrame(s._place))}
+$('#back').onclick=()=>go(Math.max(0,step-1));
+form.addEventListener('submit',async e=>{e.preventDefault();if(!validate(step))return;if(step<3){go(step+1);return}
+  const d=data(),btn=$('#next');btn.disabled=true;
+  try{
+    d._gotcha=(form.querySelector('[name=_gotcha]')||{}).value||'';
+    const how=await window.C2C_SEND(d.waitlist?'waitlist':'registration',d,(d.waitlist?'Waitlist: ':'Registration: ')+d.program+' – '+d.student);
+    if(d.waitlist&&how!=='mail'){$('#doneMsg').dataset.en=$('#doneMsg').textContent=t('rg.doneWait','You are on the waitlist. We will email you as soon as a spot opens.')}
+    shareBox(d.referralCode);
+    if(how==='mail'){$('#doneMsg').dataset.en=$('#doneMsg').textContent=t('rg.doneMail','Your email app has opened with your registration filled in. Press send and we will confirm within two business days.');}
+    go(4);
+  }catch(err){btn.disabled=false;
+    // could not reach the form service: offer the email route so nothing is lost
+    if(confirm(t('rg.failMail','We could not send your registration just now. Open your email app with everything filled in instead?'))){const dd=data();const body=Object.entries(dd).filter(([k])=>k!=='programId').map(([k,v])=>`${k}: ${v}`).join('\n');location.href=`mailto:${D.registration.email}?subject=${encodeURIComponent('Registration: '+dd.program+' – '+dd.student)}&body=${encodeURIComponent(body)}`}}
+});
+(()=>{const P=D.payments||{};if(!P.link||!/^https:\/\//.test(P.link))return;const b=document.getElementById('payBox');b.hidden=false;document.getElementById('payLink').href=P.link;
+  if(P.provider)document.getElementById('payBy').textContent=(lang()==='zh'?'由 ':'Secure checkout by ')+P.provider+(lang()==='zh'?' 提供安全支付':'')})();
+function shareBox(code){const link=location.origin+location.pathname.replace(/register\.html$/,'')+'?ref='+code;$('#refLink').value=link;
+  $('#refCopy').onclick=async()=>{try{await navigator.clipboard.writeText(link)}catch(e){$('#refLink').select();document.execCommand('copy')}$('#refCopy').firstElementChild.textContent=t('rf.copied','Copied!')};
+  if(navigator.share){$('#refShare').hidden=false;$('#refShare').onclick=()=>navigator.share({title:'Coast 2 Coast Robotics',text:t('rf.msg','We love the robotics classes at Coast 2 Coast Robotics. Have a look:'),url:link}).catch(()=>{})}}
+window.C2C_REG={render(){renderCourses();renderGrades();if(step===3)review();$$('#regForm .seg').forEach(s=>s._place&&s._place())}};
+renderCourses();renderGrades();
+})();
+</script>
+<script src="assets/replayindex.js"></script>
+<script src="assets/main.js"></script>
+<script type="module" src="assets/seats.js"></script>
+</body>
+</html>

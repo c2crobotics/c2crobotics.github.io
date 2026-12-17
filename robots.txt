@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /portal/
+Disallow: /server/
+Disallow: /_archive/
+Disallow: /scout/
+Disallow: /trophy-room/
+Allow: /
+
+Sitemap: https://c2crobotics.com/sitemap.xml

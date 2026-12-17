@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://*.supabase.co; frame-src https://www.youtube-nocookie.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://cloudflareinsights.com https://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self' mailto: https://*.list-manage.com; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer · Coast 2 Coast Robotics</title>
+<meta name="description" content="Volunteer at a VEX robotics competition hosted by the Coast 2 Coast Robotics Foundation in New York. Pick an event, a role and a shift.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coast 2 Coast Robotics">
+<meta property="og:title" content="Volunteer · Coast 2 Coast Robotics">
+<meta property="og:description" content="Volunteer at a VEX robotics competition hosted by the Coast 2 Coast Robotics Foundation in New York.">
+<meta property="og:url" content="https://c2crobotics.com/volunteer.html">
+<meta property="og:image" content="https://c2crobotics.com/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://c2crobotics.com/volunteer.html">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Inter:wght@400..900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="community" class="race">
+
+<header class="phead on-dark">
+  <div class="bgimg"><img src="assets/img/gallery/md/sugarrush-050.webp" srcset="assets/img/gallery/sm/sugarrush-050.webp 640w, assets/img/gallery/md/sugarrush-050.webp 1100w" sizes="(max-width:900px) calc(100vw - 32px), 440px" alt=""></div>
+  <div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="crumb mono fade-up"><a href="index.html" data-i18n="nav.home">Home</a><span>/</span><a href="community.html" data-i18n="nav.community">Community</a><span>/</span><span data-i18n="vo.crumb">Volunteer</span></div>
+    <h1 class="d"><span class="split-line"><span data-i18n="vo.l1">Help run a</span></span><span class="split-line"><span class="volt-text" data-i18n="vo.l2">robot competition.</span></span></h1>
+    <p class="lead fade-up d1" data-i18n="vo.lead">Every competition the Coast 2 Coast Robotics Foundation hosts runs on volunteers. Pick an event, a role and a shift. No experience needed; we train you on the day.</p>
+  </div>
+</header>
+
+<main>
+<section class="sec"><div class="wrap">
+  <form id="volForm" class="vol-card" novalidate>
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="field full" id="f-ev"><label for="vEvent"><span data-i18n="vo.ev">Which competition?</span> <i>*</i></label><select id="vEvent" required></select><span class="msg" data-i18n="rg.eReq">Required</span></div>
+    <div class="field full" id="f-roles"><label><span data-i18n="vo.roles">Roles you'd enjoy (pick any)</span> <i>*</i></label><div class="vol-pick" id="vRoles"></div><span class="msg" data-i18n="vo.eRole">Pick at least one role.</span></div>
+    <div class="field full" id="f-shift"><label><span data-i18n="vo.shift">Shift</span> <i>*</i></label><div class="vol-pick" id="vShifts" role="radiogroup"></div><span class="msg" data-i18n="vo.eShift">Pick a shift.</span></div>
+    <div class="fgrid">
+      <div class="field" id="f-name"><label for="vName"><span data-i18n="vo.name">Full name</span> <i>*</i></label><input id="vName" autocomplete="name" required><span class="msg" data-i18n="rg.eReq">Required</span></div>
+      <div class="field" id="f-email"><label for="vEmail"><span data-i18n="rg.email">Email</span> <i>*</i></label><input id="vEmail" type="email" autocomplete="email" required><span class="msg" data-i18n="rg.eEmail">Enter a valid email</span></div>
+      <div class="field" id="f-phone"><label for="vPhone"><span data-i18n="rg.phone">Mobile phone</span> <i>*</i></label><input id="vPhone" type="tel" autocomplete="tel" required><span class="msg" data-i18n="rg.ePhone">Enter a valid phone number</span></div>
+      <div class="field"><label data-i18n="vo.age">I am</label><div class="seg" id="vAge" role="group" aria-label="Age group"><button type="button" class="on" data-v="adult" data-i18n="vo.adult">An adult</button><button type="button" data-v="student" data-i18n="vo.student">A student (13–17)</button></div></div>
+      <div class="field full"><label for="vExp" data-i18n="vo.exp">Robotics experience</label><select id="vExp"><option value="None" data-i18n="vo.exp0">None, happy to learn</option><option value="Parent of a competitor" data-i18n="vo.exp1">Parent of a competitor</option><option value="Former competitor" data-i18n="vo.exp2">Former competitor</option><option value="Has volunteered at VEX events" data-i18n="vo.exp3">Has volunteered at VEX events before</option></select></div>
+      <div class="field full"><label for="vNotes" data-i18n="vo.notes">Anything else? (languages you speak, times you can't do)</label><textarea id="vNotes"></textarea></div>
+    </div>
+    <p class="vol-minor" id="vMinor" hidden data-i18n="vo.minor">Students under 18 need a parent or guardian's OK. We'll email them to confirm before the event.</p>
+    <div class="vol-foot"><button type="submit" class="btn btn-primary" id="vSend"><span data-i18n="vo.send">Sign me up</span> <span class="arr">→</span></button>
+      <small data-i18n="vo.priv">We only use your details to organize the event. See our <a href="privacy.html">Privacy & Terms</a>.</small></div>
+  </form>
+  <div class="done-box vol-done" id="volDone" hidden><b data-i18n="vo.doneT">Thank you!</b><br><span id="volDoneP" data-i18n="vo.doneP">You're signed up. We'll email you the details and your shift a few days before the event.</span></div>
+</div></section>
+</main>
+
+<script src="assets/data.js"></script>
+<script src="assets/robotevents.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/hosted.js"></script>
+<script src="assets/replayindex.js"></script>
+<script src="assets/main.js"></script>
+<script type="module">
+/* Volunteer sign-up for competitions C2C hosts. Saved in the portal once it runs on its real
+   database (coaches see the list there); until then it goes through the website's form sender
+   (Formspree / email), like registration. */
+import { CONFIG } from './portal/js/config.js';
+import * as SC from './portal/js/site-content.js';
+const D=window.C2C||{},V=D.volunteer||{roles:[],shifts:[]},$=id=>document.getElementById(id);
+const zh=()=>{try{return localStorage.getItem('c2c-lang')==='zh'}catch(e){return false}};
+const Z=(en,cn)=>zh()?cn:en, esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const today=new Date().toLocaleDateString('en-CA');
+const EV=((window.C2C_HOSTED||{}).events||[]).filter(e=>!e.canceled&&!e.remote&&e.start>=today&&((D.eventInfo||{})[e.sku]||{}).volunteers!==false);
+/* sessions of one event day (same name before ":" and same date) are one volunteer choice */
+const short=n=>n.split(/:\s/)[0].replace(/\s+-\s+(Morning|Afternoon|Evening)\s+Session$/i,'');
+const days=[];EV.forEach(e=>{const k=short(e.name)+'|'+e.start,ses=(e.name.match(/-\s+(Morning|Afternoon|Evening)\s+Session/i)||[])[1];let d=days.find(x=>x.k===k);
+  if(!d)days.push(d={k,sku:e.sku,name:short(e.name),start:e.start,venue:e.venue,city:e.city,ses:[],time:(((D.eventInfo||{})[e.sku]||{}).schedule||[[]])[0][0]||''});if(ses)d.ses.push(ses)});
+/* "Jan 9 · Event · Morning & afternoon · Venue, City · 7:30 am" (the time only once eventInfo has a schedule) */
+const label=d=>[md(d.start),d.name,d.ses.length?(d.ses.length>1?Z('Morning & afternoon','上午和下午'):Z(d.ses[0],{Morning:'上午',Afternoon:'下午',Evening:'晚上'}[d.ses[0]]||d.ses[0])):'',
+  [d.venue,d.city].filter(Boolean).join(', '),d.time?Z('starts ','开始 ')+d.time:Z('time TBA','时间待定')].filter(Boolean).join(' · ');
+const pre=new URLSearchParams(location.search).get('sku');
+const preDay=(()=>{const e=EV.find(x=>x.sku===pre);return e?short(e.name)+'|'+e.start:''})();
+let age='adult';
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const md=iso=>{const[,m,d]=iso.split('-').map(Number);return zh()?`${m}月${d}日`:`${MON[m-1]} ${d}`};
+function draw(){
+  const ev=$('vEvent').value||preDay,roles=new Set([...document.querySelectorAll('#vRoles input:checked')].map(i=>i.value)),sh=(document.querySelector('#vShifts input:checked')||{}).value;
+  $('vEvent').innerHTML=days.length?`<option value="">${Z('Choose one','请选择')}</option>`+days.map(d=>`<option value="${esc(d.k)}" ${d.k===ev?'selected':''}>${esc(label(d))}</option>`).join('')+`<option value="any" ${ev==='any'?'selected':''}>${Z('Any upcoming competition','任何即将举行的比赛')}</option>`
+    :`<option value="any">${Z('The next competition we host','我们主办的下一场比赛')}</option>`;
+  $('vRoles').innerHTML=V.roles.map(([id,en,cn])=>`<label class="vp"><input type="checkbox" value="${id}" ${roles.has(id)?'checked':''}><span>${esc(Z(en,cn))}</span></label>`).join('');
+  $('vShifts').innerHTML=V.shifts.map(([id,en,cn])=>`<label class="vp"><input type="radio" name="shift" value="${id}" ${sh===id?'checked':''}><span>${esc(Z(en,cn))}</span></label>`).join('');
+}
+draw();document.addEventListener('click',e=>{if(e.target.closest('.lang button'))setTimeout(draw,80)});
+const seg=$('vAge');seg.insertAdjacentHTML('afterbegin','<span class="thumb"></span>');
+const place=()=>{const b=seg.querySelector('button.on'),th=seg.querySelector('.thumb');th.style.width=b.offsetWidth+'px';th.style.transform=`translateX(${b.offsetLeft}px)`};
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;seg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));age=b.dataset.v;$('vMinor').hidden=age!=='student';place()});
+requestAnimationFrame(place);addEventListener('resize',place);
+document.addEventListener('change',e=>{const f=e.target.closest('.field');if(f)f.classList.remove('err')});
+const req=(id,ok)=>{$(id).classList.toggle('err',!ok);return ok};
+$('volForm').addEventListener('submit',async e=>{e.preventDefault();
+  const roles=[...document.querySelectorAll('#vRoles input:checked')].map(i=>i.value),shift=(document.querySelector('#vShifts input:checked')||{}).value||'';
+  let ok=req('f-ev',!!$('vEvent').value);ok=req('f-roles',roles.length>0)&&ok;ok=req('f-shift',!!shift)&&ok;
+  ok=req('f-name',$('vName').value.trim().length>1)&&ok;
+  ok=req('f-email',/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('vEmail').value.trim()))&&ok;
+  ok=req('f-phone',$('vPhone').value.replace(/\D/g,'').length>=10)&&ok;
+  if(!ok){const f=document.querySelector('#volForm .err input,#volForm .err select');if(f)f.focus();return}
+  const d=days.find(x=>x.k===$('vEvent').value)||{};
+  const name=(a,b)=>((V[a]||[]).find(r=>r[0]===b)||[,b])[1];
+  const row={event_sku:d.sku||'',event_name:d.name||'Any upcoming competition',event_date:d.start||'',roles,shift,name:$('vName').value.trim(),email:$('vEmail').value.trim(),
+    phone:$('vPhone').value.trim(),age_group:age,experience:$('vExp').value,notes:$('vNotes').value.trim()};
+  const btn=$('vSend');btn.disabled=true;
+  try{
+    let how='sent';
+    const live=CONFIG.MODE==='supabase'||(new URLSearchParams(location.search).has('preview')&&/^(localhost|127\.0\.0\.1)$/.test(location.hostname));
+    if(live&&SC.submitVolunteer)await SC.submitVolunteer(row);
+    else how=await window.C2C_SEND('volunteer',{...row,roles:roles.map(r=>name('roles',r)).join(', '),shift:name('shifts',shift),_gotcha:document.querySelector('#volForm [name=_gotcha]').value},
+      'Volunteer: '+row.event_name+(row.event_date?' ('+row.event_date+')':'')+' – '+row.name);
+    if(how==='mail')$('volDoneP').textContent=Z('Your email app has opened with your sign-up filled in. Press send and we will confirm by email.','您的邮件应用已打开并填好报名信息，请点击发送，我们会通过邮件确认。');
+    $('volForm').hidden=true;$('volDone').hidden=false;$('volDone').scrollIntoView({block:'center'});
+  }catch(err){btn.disabled=false;
+    if(err&&err.message==='rate'){alert(Z('You have already signed up several times in the last hour. We have your details; we will be in touch by email.','您在过去一小时内已多次报名，我们已收到您的信息，会通过邮件联系您。'));return}
+    alert(Z('We could not send your sign-up just now. Please try again, or email info@c2crobotics.com.','暂时无法提交，请重试，或发邮件至 info@c2crobotics.com。'))}
+});
+</script>
+</body>
+</html>
