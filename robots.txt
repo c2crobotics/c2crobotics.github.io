@@ -6,4 +6,4 @@ Disallow: /scout/
 Disallow: /trophy-room/
 Allow: /
 
-Sitemap: https://c2crobotics.com/sitemap.xml
+Sitemap: https://www.c2crobotics.com/sitemap.xml

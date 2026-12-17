@@ -581,8 +581,8 @@ window.C2C_SEND=async(form,data,subject)=>{
   const ld={"@context":"https://schema.org","@graph":host.map(e=>({"@type":"Event",name:e.name,startDate:e.start,endDate:e.end||e.start,
     eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",
     location:{"@type":"Place",name:e.city||"New York",address:e.city||"New York"},
-    organizer:{"@type":"Organization",name:"Coast 2 Coast Robotics",url:"https://c2crobotics.com/"},
-    url:e.sku?C2C_REURL(e.sku):"https://c2crobotics.com/calendar.html"}))};
+    organizer:{"@type":"Organization",name:"Coast 2 Coast Robotics",url:"https://www.c2crobotics.com/"},
+    url:e.sku?C2C_REURL(e.sku):"https://www.c2crobotics.com/calendar.html"}))};
   const sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify(ld);document.head.append(sc)})();
 
 /* =====================================================================

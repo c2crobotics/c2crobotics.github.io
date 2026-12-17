@@ -11,9 +11,9 @@
 <meta property="og:site_name" content="Coast 2 Coast Robotics">
 <meta property="og:title" content="Competitions we host · Coast 2 Coast Robotics">
 <meta property="og:description" content="VEX robotics competitions hosted in New York by the Coast 2 Coast Robotics Foundation.">
-<meta property="og:image" content="https://c2crobotics.com/assets/img/share.jpg">
+<meta property="og:image" content="https://www.c2crobotics.com/assets/img/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://c2crobotics.com/competitions/">
+<link rel="canonical" href="https://www.c2crobotics.com/competitions/">
 <link rel="icon" href="assets/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -111,7 +111,7 @@ function page(){
     sc.textContent=JSON.stringify({"@context":"https://schema.org","@type":"Event",name:E.name,startDate:E.start,endDate:E.end||E.start,
       eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:E.remote?"https://schema.org/OnlineEventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
       location:E.remote?{"@type":"VirtualLocation",url:C2C_REURL(E.sku)}:{"@type":"Place",name:E.venue||E.city,address:addr||E.city},
-      organizer:{"@type":"Organization",name:"Coast 2 Coast Robotics Foundation",url:"https://c2crobotics.com/community.html"},url:"https://c2crobotics.com/"+EVURL(E)});document.head.append(sc)}
+      organizer:{"@type":"Organization",name:"Coast 2 Coast Robotics Foundation",url:"https://www.c2crobotics.com/community.html"},url:"https://www.c2crobotics.com/"+EVURL(E)});document.head.append(sc)}
 }
 const draw=()=>E?page():index();
 draw();document.addEventListener('click',e=>{if(e.target.closest('.lang button'))setTimeout(draw,80)});
