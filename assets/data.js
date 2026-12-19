@@ -366,6 +366,30 @@ window.C2C = {
   },
 
 
+  /* ALUMNI — the schools C2C alumni have gone on to. Just list the school names. */
+  alumni: [
+    { school:"Harvard University", zh:"哈佛大学" },
+    { school:"Stanford University", zh:"斯坦福大学" },
+    { school:"Johns Hopkins University", zh:"约翰斯·霍普金斯大学" },
+    { school:"Northwestern University", zh:"西北大学" },
+    { school:"University of Pennsylvania", zh:"宾夕法尼亚大学" },
+    { school:"Cornell University", zh:"康奈尔大学" },
+    { school:"Columbia University", zh:"哥伦比亚大学" },
+    { school:"UC Berkeley", zh:"加州大学伯克利分校" },
+    { school:"Rice University", zh:"莱斯大学" },
+    { school:"Carnegie Mellon University", zh:"卡内基梅隆大学" },
+    { school:"New York University", zh:"纽约大学" },
+    { school:"Georgia Institute of Technology", zh:"佐治亚理工学院" },
+    { school:"University of Illinois Urbana-Champaign", zh:"伊利诺伊大学厄巴纳-香槟分校" },
+    { school:"Rutgers University", zh:"罗格斯大学" },
+    { school:"Purdue University", zh:"普渡大学" },
+    { school:"Rensselaer Polytechnic Institute", zh:"伦斯勒理工学院" },
+    { school:"Stony Brook University", zh:"石溪大学" },
+    { school:"Rochester Institute of Technology", zh:"罗切斯特理工学院" },
+    { school:"Babson College", zh:"百森商学院" },
+    { school:"Hunter College", zh:"亨特学院" },
+  ],
+
   /* COACHES — add more coaches with the same shape as the entry below.
      photo is optional (e.g. 'assets/img/coaches/name.jpg'). */
   coaches: [

@@ -790,6 +790,15 @@ iframe.vxv{cursor:auto}
 
 
 
+<!-- ALUMNI -->
+<section class="a5" data-nav="Alumni" data-nav-key="v5.n7">
+  <div class="wrap">
+    <div class="xh reveal"><div><span class="tag" data-i18n="v5.aK">After C2C</span><h2 class="cap" data-i18n="v5.aT">Where our alumni go</h2></div></div>
+    <div class="acards stagger" id="acards"></div>
+  </div>
+</section>
+
+
 <!-- 6. PARTNERS -->
 <section class="q5">
   <div class="wrap">
@@ -812,10 +821,10 @@ iframe.vxv{cursor:auto}
 <nav class="dots5" id="dots5" aria-label="Sections"></nav>
 </main>
 
-<script src="assets/data.js?v=a550ffa9"></script>
+<script src="assets/data.js?v=26a3566c"></script>
 <script src="assets/robotevents.js?v=ee77b607"></script>
 <script src="assets/eventimages.js?v=00bae98a"></script>
-<script src="assets/i18n.js?v=8010e2a0"></script>
+<script src="assets/i18n.js?v=d7ae947c"></script>
 <script src="assets/replayindex.js?v=d8d8a05c"></script>
 <script src="assets/hosted.js?v=f8020dd7"></script>
 <script src="assets/main.js?v=ea0d566c"></script>
@@ -915,6 +924,10 @@ function worldRows(){const W=awards.filter(a=>a.tier==='World').sort((a,b)=>(b.d
   $('#xrows').innerHTML=W.map(a=>{const nmT=RE.teams[a.team]?.name||'';return `<div class="xrow"><span class="yr">${(a.date||'').slice(0,4)}</span><div><h3>${esc(aw(a.title))}</h3><p>${esc(a.event)}</p></div><span class="tm">${esc(a.team)}${nmT?' · '+esc(nmT):''}</span></div>`}).join('');
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.3});
   document.querySelectorAll('.xrow').forEach((r,i)=>{r.style.transitionDelay=(i%3)*80+'ms';RMo?r.classList.add('in'):io.observe(r)})}
+/* ---- alumni ---- */
+function alumni(){const L=(D.alumni||[]).filter(x=>!x.placeholder);const sec=document.querySelector('.a5');if(!L.length){if(sec)sec.remove();return}if(!sec)return;
+  $('#acards').innerHTML=L.map(x=>`<div class="ac"><span class="cap-i" aria-hidden="true"></span><span class="to">${esc(zh()&&x.zh?x.zh:x.school)}</span></div>`).join('');
+  const mq=document.getElementById('amq');if(mq)mq.innerHTML=''}
 /* ---- section index + letter headings ---- */
 function dots(){const secs=[...document.querySelectorAll('[data-nav]')];secs.forEach((s,i)=>s.id=s.id||'sec'+i);
   $('#dots5').innerHTML=secs.map(s=>`<a href="#${s.id}"><span>${esc(zh()&&window.C2C_ZH[s.dataset.navKey]||s.dataset.nav)}</span><i></i></a>`).join('');
@@ -924,7 +937,7 @@ function dots(){const secs=[...document.querySelectorAll('[data-nav]')];secs.for
 function letters(){document.querySelectorAll('.v5 h2.cap').forEach(h=>{if(h.querySelector('.ch')||h.children.length&&!h.dataset.i18n)return;const txt=h.textContent;let n=0;
   h.innerHTML=zh()?[...txt].map(c=>`<span class="ch" style="transition-delay:${(n++)*28}ms">${c}</span>`).join(''):txt.split(' ').map(w=>`<span class="wd5">${[...w].map(c=>`<span class="ch" style="transition-delay:${(n++)*22}ms">${c}</span>`).join('')}</span>`).join(' ');
   if(RMo){h.classList.add('go');return}const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){h.classList.add('go');o.disconnect()}},{threshold:.4});o.observe(h)})}
-function all(){sponsors();nextText();tick();feed();lineup();worldRows();dots();letters()}
+function all(){sponsors();nextText();tick();feed();lineup();worldRows();alumni();dots();letters()}
 all();
 document.addEventListener('click',e=>{if(e.target.closest('.lang button'))setTimeout(all,60)});
 })();
